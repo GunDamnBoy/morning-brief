@@ -1,0 +1,43 @@
+{
+ "title": "三庫合一晨報",
+ "updated": "2026-12-01T14:10:15+08:00",
+ "updatedLabel": "12/01 14:10",
+ "count": 1,
+ "days": [
+  {
+   "date": "2026-12-01",
+   "weekday": "二",
+   "file": "data/2026-12-01.json",
+   "headline": "股市反彈有了收盤，利率和輝達的政策風險都沒有讓路",
+   "thermo": 30,
+   "judgments": [
+    {
+     "short": "升息定價更確定",
+     "status": "up"
+    },
+    {
+     "short": "輝達政策風險成定局",
+     "status": "turn"
+    },
+    {
+     "short": "AI 反彈沒有寬度",
+     "status": "div"
+    },
+    {
+     "short": "台股選後反彈成立",
+     "status": "up"
+    },
+    {
+     "short": "信用利差停止走闊",
+     "status": "new"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "turn": 1,
+    "div": 1,
+    "new": 1
+   }
+  }
+ ]
+}

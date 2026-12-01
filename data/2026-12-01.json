@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-01",
+ "weekday": "二",
+ "built": "2026-12-01T08:30:00+08:00",
+ "headline": "股市反彈有了收盤，利率和輝達的政策風險都沒有讓路",
+ "thermo": {
+  "v": 30,
+  "prev": 26,
+  "why": "上調 4 格：台股、美股都收紅，高收益利差收斂。只調 4 格：升息定價更確定、輝達聽證才開始、標普 11 月仍跌 3.1%。"
+ },
+ "snap": [
+  {
+   "k": "標普 500",
+   "v": "7,344.73",
+   "d": "+0.65%｜11 月 −3.1%"
+  },
+  {
+   "k": "台股加權",
+   "v": "41,119.55",
+   "d": "+4.61%｜外資買超 342.55 億"
+  },
+  {
+   "k": "美 10 年期",
+   "v": "4.951%",
+   "d": "離 5% 差 5bp"
+  },
+  {
+   "k": "Fed 12/09 升一碼",
+   "v": "98.5%",
+   "d": "前一日 95.8%"
+  },
+  {
+   "k": "高收益 OAS",
+   "v": "3.68%",
+   "d": "前值 3.77%，收斂 9bp"
+  }
+ ],
+ "judgments": [
+  {
+   "id": "j1",
+   "status": "up",
+   "short": "升息定價更確定",
+   "title": "升息定價更確定，股市反彈沒有換來央行讓步",
+   "action": "收息放在短天期。存續期間等 12/04 非農之後再分批拉長。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N3",
+      "text": "Fed 12/09 升一碼機率由 95.8% 升到 98.5%，1 月再升一碼的累計機率 70.9%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N3",
+      "text": "10 年期收 4.951%，離 5% 只差 5bp；2s10s 利差首度縮進 20bp。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N4",
+      "text": "植田暗示 12 月升息，OIS 定價升到約 86%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     }
+    ],
+    "podcast": [],
+    "chart": [
+     {
+      "ref": "C5",
+      "text": "10 年期由 10/5 的 5.31% 降到 4.85%，一半來自通膨預期下降，實質利率仍有 2.73%。",
+      "note": "圖的資料停在 4.85%，之後 10 年期已回到 4.951%。圖的「拉長存續期」建議要等非農確認。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-11-30/05-10y-down-46bp-from-oct-high-half-is-breakeven.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "status": "turn",
+   "short": "輝達政策風險成定局",
+   "title": "輝達的政策風險已成定局：問題從「會不會收緊」變成「收多緊、拖多久」",
+   "action": "聽證週（12/01–12/03）不加碼輝達。治理折價當成長期因素看，不當成單一事件。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N5",
+      "text": "11-30 輝達設首席合規長，要求海外買家裝晶片定位軟體，並支持立法。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N5",
+      "text": "黃仁勳 12-01 眾院閉門約談，12-03 參院銀行委員會公開聽證。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N5",
+      "text": "摩根大通估 MATCH 法案生效，ASML 2028 年營收比預期低約 10%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "PX1",
+      "text": "三集都認為風險還沒被定價，分歧在期限。",
+      "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-01"
+     },
+     {
+      "ref": "PX1",
+      "text": "Trez：風險隨聽證與調查結束而收斂。Galloway：董事會不換人，治理折價就不會消失。Gave：這是政策體制的改變。",
+      "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-01"
+     }
+    ],
+    "chart": []
+   }
+  },
+  {
+   "id": "j3",
+   "status": "div",
+   "short": "AI 反彈沒有寬度",
+   "title": "AI 反彈有價格、沒有寬度，podcast 已經在談頂部",
+   "action": "不追 AI 反彈。那指跌回 11/20 低點以下就降曝險。黃金與銅要算成同一類風險，不能當科技股的對沖。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N2",
+      "text": "費半 +2.74%，但反彈集中在半導體、資安併購與個別 AI 題材。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N2",
+      "text": "標普全月仍 −3.1%、連三個月收黑；輝達 11 月跌約 25%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N35",
+      "text": "BTIG：1980 年以來五次「200 日線下＋黑五漲逾 0.75%」，全落在空頭市場。",
+      "url": "https://www.cnbc.com/2026/11/30/the-stock-market-has-made-a-powerful-bounce-out-of-a-correction-chart-analysts-dont-trust-it.html"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:oddlots-1:t1",
+      "text": "Gave：美國決策者的底線是不容熊市，政策會向股市低頭；代價是法治折價上升。",
+      "url": "https://podcasts.apple.com/us/podcast/id1056200096?i=1000804825647",
+      "show": "Odd Lots"
+     },
+     {
+      "ref": "P:twentyvc-1:t1",
+      "text": "Clark：平台基金的規模、持股與出場數學正在失衡。",
+      "url": "https://podcasts.apple.com/us/podcast/id958230465?i=1000804814260",
+      "show": "20VC"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C1",
+      "text": "那指上週漲 6.68%，是 2015 年來第 12 大週漲幅，仍比 10/6 高點低 12.6%。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-11-30/01-nasdaq-week-up-67-still-126-below-oct-high.png"
+     },
+     {
+      "ref": "C3",
+      "text": "10/7 以來黃金、銅與那指的相關升到 0.55、0.63，黃金與銅已不能當作科技股的對沖。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-11-30/03-ai-trade-gold-copper-follow-nasdaq-treasury-hedge-back.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j4",
+   "status": "up",
+   "short": "台股選後反彈成立",
+   "title": "台股選後反彈成立，但還不算外資轉向",
+   "action": "不追價。外資連續買超、新台幣收在 33 以內，兩件事同時成立才算轉向。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N1",
+      "text": "加權大漲 1,811.47 點收 41,119.55（+4.61%），外資買超 342.55 億元，結束連 10 賣。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N1",
+      "text": "外資買超集中在主動式 ETF 與 0050，同時賣金控股；MSCI 季度調整 11-30 尾盤生效。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N1",
+      "text": "新台幣收貶到 32.946、盤中破 33；融資張數反減 13,105 張，散戶沒有追。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     }
+    ],
+    "podcast": [],
+    "chart": [
+     {
+      "ref": "C4",
+      "text": "亞洲對照：韓國穩市基金觸發線 1,500 點只有 KOSPI 現價的 30.5%，政策托底不能當見底訊號。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-11-30/04-korea-fund-trigger-1500-kospi-must-fall-70pct.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j5",
+   "status": "new",
+   "short": "信用利差停止走闊",
+   "title": "信用利差停止走闊，是見底的第一個必要條件；AI 融資開始分層定價",
+   "action": "這是必要條件，還不是充分條件。高收益 OAS 回到 3.5% 以下，再考慮提高風險部位。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N7",
+      "text": "高收益 OAS 11-27 收 3.68%，比前一日 3.77% 收斂 9bp；仍比 11-13 的 3.23% 寬約 45bp。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     },
+     {
+      "ref": "N7",
+      "text": "CoreWeave 以 Meta 合約 GPU 擔保的貸款殖利率至少 7.6%，不到其高收益債約 16% 的一半。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t4",
+      "text": "燃氣渦輪已售罄，美國每年新增天然氣機組可能從 5–10 GW 跳到 35–40 GW。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000804869044",
+      "show": "Bloomberg Surveillance"
+     },
+     {
+      "ref": "P:twentyvc-1:t1",
+      "text": "Clark 願意替特定管理人核保，但不替整個平台類別核保。",
+      "url": "https://podcasts.apple.com/us/podcast/id958230465?i=1000804814260",
+      "show": "20VC"
+     }
+    ],
+    "chart": []
+   }
+  }
+ ],
+ "watch": [
+  {
+   "when": "台北 12/01 13:30",
+   "what": "台股收盤：外資能否連續第二天買超；新台幣能否收在 33 以內。"
+  },
+  {
+   "when": "台北 12/02 05:00",
+   "what": "美股收盤：標普能否站上 7,363；輝達在約談後能否守住 150。"
+  },
+  {
+   "when": "12/03（四）",
+   "what": "參院公開聽證：出口管制是否綁進 NDAA。"
+  },
+  {
+   "when": "12/04（五）",
+   "what": "美國 11 月非農：是否低於 FactSet 預估的 8 萬人。"
+  }
+ ],
+ "review": [],
+ "folded": [
+  "原油：WTI 11 月跌近 21%，是 2020 年 3 月以來最大月跌；曲線仍是逆價差。",
+  "黃金：GLD 持倉連三個交易日不變。11/27 單日漲 2.1%，只回到 11/19 的價位。",
+  "美國財政：Trez 認為 3,500 億美元國防追加預算在民主黨接手後會落空。",
+  "交易制度：12/06 起美股主要交易所加入夜盤。"
+ ],
+ "sources": {
+  "news": {
+   "date": "2026-12-01",
+   "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-01/overview"
+  },
+  "podcast": {
+   "date": "2026-12-01",
+   "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-01"
+  },
+  "chart": {
+   "date": "2026-11-30",
+   "url": "https://gundamnboy.github.io/chart-of-the-day/"
+  }
+ },
+ "about": {
+  "run": "第一期，由 12/01 互動對話中的樣本轉成正式格式；之後每天 08:30 由排程產出。",
+  "gaps": [
+   "五圖用 11-30 那一期：當天的五圖 11:45 才發布。"
+  ]
+ }
+}

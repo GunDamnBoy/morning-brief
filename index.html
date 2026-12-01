@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三庫合一晨報</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Schibsted+Grotesk:wght@500;800&display=swap" rel="stylesheet">
+<style>
+/* KB 設計系統 v1（2026-12-01）；本站站色 青綠 #2ec4b6
+   VOICE: 晨間交班單，結論先行，一句一件事
+   IDEA: 藥盒標籤——青綠色帶放今天一句話、溫度、五個數字與共振矩陣；白底放五張判斷卡
+   PICTURE: 判斷 × 來源的共振矩陣（實心＝該來源有證據）
+   COLOUR: 站色色塊上一律黑字 #0b0b0b；狀態標籤用黑、白、淡紫，不借別站的站色 */
+:root{color-scheme:light dark;--site:#2ec4b6;
+--bg:light-dark(#ffffff,#061615);--ink:light-dark(#0b0b0b,#e9f5f3);--mute:light-dark(#525a59,#9db8b4);
+--line:light-dark(#d8dfde,#1d3836);--card:light-dark(#ffffff,#0a201e);--soft:light-dark(#f1f6f5,#0f2a28);
+--div:light-dark(#e8e0ff,#2e2650);--divk:light-dark(#3f2a96,#d4c9ff);--warnc:light-dark(#b3261e,#ff8f85)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.num{font-family:"Schibsted Grotesk","Noto Sans TC",sans-serif;font-variant-numeric:tabular-nums}
+a{color:inherit}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.top{background:var(--site);color:#0b0b0b}
+.mast{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.logo{font-size:20px;font-weight:900}
+.nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.nav button,.nav select{font:700 14px "Noto Sans TC",sans-serif;color:#0b0b0b;background:transparent;border:1.5px solid #0b0b0b;padding:0 12px;height:40px;cursor:pointer;border-radius:0}
+.nav select{font-family:"Schibsted Grotesk","Noto Sans TC",sans-serif;background:rgba(255,255,255,.45)}
+.nav button:hover:not(:disabled){background:#0b0b0b;color:var(--site)}
+.nav button:disabled{opacity:.35;cursor:default}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:500;margin-top:16px}
+.meta span{white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start;margin-top:14px}
+h1{font-size:clamp(28px,4.2vw,46px);line-height:1.15;margin:0 0 14px;font-weight:900;text-wrap:balance}
+.thermo{display:flex;align-items:baseline;gap:12px;margin:6px 0}
+.thermo b{font-size:52px;line-height:1;font-weight:800}
+.bar{height:10px;background:rgba(11,11,11,.18);position:relative;margin:6px 0 6px}
+.bar i{position:absolute;inset:0 auto 0 0;background:#0b0b0b}
+.bar u{position:absolute;top:-4px;bottom:-4px;width:2px;background:#0b0b0b;opacity:.45}
+.why{font-size:14px;margin:0}
+.mx{background:#fff;color:#0b0b0b;padding:14px 16px 10px}
+.mx table{width:100%;border-collapse:collapse;font-size:14px}
+.mx th{font-weight:500;font-size:13px;color:#5b615e;text-align:center;padding:4px 2px}
+.mx th:first-child{text-align:left}
+.mx td{border-top:1px solid #e3e7e5;padding:8px 2px;vertical-align:middle}
+.mx td.d{text-align:center;width:58px}
+.mx td a{color:#0b0b0b;text-decoration:none;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.dot{display:inline-block;width:16px;height:16px;border-radius:50%;border:2px solid #0b0b0b}
+.dot.on{background:#0b0b0b}
+.cap{font-size:13px;color:#5b615e;margin-top:8px}
+.chip{display:inline-block;font-size:13px;font-weight:800;padding:1px 8px;white-space:nowrap;border:1.5px solid #0b0b0b;color:#0b0b0b;background:#fff}
+.chip.turn{background:#0b0b0b;color:#fff}
+.chip.div{background:#e8e0ff;border-color:#e8e0ff;color:#3f2a96}
+.chip.new{background:var(--site);border-color:#0b0b0b}
+.chip.down{border-style:dashed}
+.snap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:rgba(11,11,11,.25);margin-top:22px;border:1px solid rgba(11,11,11,.25)}
+.snap div{background:var(--site);padding:10px 12px}
+.snap small{display:block;font-size:13px;font-weight:500}
+.snap b{font-size:20px;white-space:nowrap}
+.snap em{display:block;font-style:normal;font-size:13px}
+h2{font-size:24px;line-height:1.25;margin:0 0 14px;font-weight:900}
+.lede{color:var(--mute);margin:-6px 0 18px;max-width:70ch}
+.card{border:1.5px solid var(--ink);margin-bottom:22px;background:var(--card);scroll-margin-top:16px}
+.card.div{border-color:var(--divk)}
+.ch{display:flex;gap:12px;align-items:flex-start;padding:16px 18px 6px}
+.ch .n{font-size:30px;font-weight:800;line-height:1}
+.ch h3{margin:4px 0 0;font-size:21px;line-height:1.35;font-weight:900;text-wrap:balance}
+.view{margin:10px 18px 14px;padding:10px 14px;background:var(--soft)}
+.view b{font-weight:900}
+.ev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--line)}
+.ev>div{padding:14px 18px;border-right:1.5px solid var(--line)}
+.ev>div:last-child{border-right:0}
+.ev h4{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--mute)}
+.ev p{margin:0 0 8px;font-size:15px}
+.ev p a{font-size:13px;font-weight:700;margin-left:6px;white-space:nowrap}
+.ev .who{font-size:13px;font-weight:700;color:var(--mute);margin-right:4px}
+.ev .none{color:var(--mute);font-size:14px}
+.ev .note{font-size:14px;color:var(--warnc)}
+.ev img{width:100%;height:auto;display:block;margin:6px 0 10px;border:1px solid var(--line);background:#fff}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:34px}
+.watch{padding-left:20px}
+.watch li{margin-bottom:10px}
+.watch b{white-space:nowrap}
+.rv li{margin-bottom:10px;list-style:none}
+.rv{padding:0}
+.vd{display:inline-block;font-size:13px;font-weight:800;padding:0 7px;border:1.5px solid currentColor;margin-right:6px}
+.vd.應驗{color:light-dark(#00754a,#4fd39f)}.vd.落空{color:var(--warnc)}.vd.未決{color:var(--mute)}
+details{border-top:1.5px solid var(--ink);padding:10px 0}
+details summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+details li{margin-bottom:8px}
+.foot{font-size:13px;color:var(--mute);border-top:1.5px solid var(--line)}
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.snap{grid-template-columns:repeat(2,minmax(0,1fr))}.snap div:last-child{grid-column:span 2}.ev{grid-template-columns:minmax(0,1fr)}.ev>div{border-right:0;border-bottom:1.5px solid var(--line)}.ev>div:last-child{border-bottom:0}.split{grid-template-columns:minmax(0,1fr)}.nav{margin-left:0;width:100%}.nav select{flex:1}}
+@media(max-width:420px){.mx td.d{width:38px}.mx th{font-size:12px}}
+</style>
+</head>
+<body>
+<header class="band top">
+<div class="wrap">
+  <div class="mast">
+    <div class="logo">三庫合一晨報</div>
+    <div class="nav">
+      <button id="prev" type="button">← 前一天</button>
+      <select id="pick" aria-label="選擇日期"></select>
+      <button id="next" type="button">後一天 →</button>
+    </div>
+  </div>
+  <div class="meta num" id="meta">讀取中…</div>
+  <div class="hero">
+    <div>
+      <h1 id="headline"></h1>
+      <div class="thermo"><b class="num" id="tv"></b><span>市場溫度（0–100）<br><span id="tprev" style="font-size:14px"></span></span></div>
+      <div class="bar" aria-hidden="true"><i id="tbar"></i><u id="tmark"></u></div>
+      <p class="why" id="why"></p>
+    </div>
+    <div class="mx">
+      <table>
+        <thead><tr><th>今天的判斷</th><th>新聞</th><th>Podcast</th><th>圖</th></tr></thead>
+        <tbody id="mx"></tbody>
+      </table>
+      <div class="cap">實心＝該來源有證據。三點全滿＝三方共振。點判斷跳到內文。</div>
+    </div>
+  </div>
+  <div class="snap" id="snap"></div>
+</div>
+</header>
+
+<main class="band">
+<div class="wrap" id="main">
+  <div class="empty">讀取中…</div>
+</div>
+</main>
+
+<footer class="band foot">
+<div class="wrap">
+  <p>每天 08:30 由三個站的最新一期合成：<a href="https://gundamnboy.github.io/advisory-rewrite/">投顧知識庫</a>、<a href="https://gundamnboy.github.io/podcast-knowledge-digest/">Podcast 摘譯</a>、<a href="https://gundamnboy.github.io/chart-of-the-day/">每日五圖</a>（五圖 11:45 才發布，所以 08:30 用的是前一期）。每一條證據都掛著出處，發布前由程式核對編號與數字。判斷與做法由 Claude 依三站內容整理，非投資建議。</p>
+</div>
+</footer>
+
+<script>
+{
+const ST = {up:["加強","up"], turn:["轉向","turn"], div:["背離","div"], new:["新增","new"], down:["減弱","down"]};
+const SRC = [["news","新聞儀表板","原文"],["podcast","Podcast","收聽"],["chart","每日五圖","原站"]];
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https:\/\//.test(String(u || "")) ? esc(u) : "";
+let DAYS = [], DOC = null;
+
+async function J(p, fresh){
+  const r = await fetch(p + "?t=" + (fresh ? Date.now() : ""), fresh ? {cache:"no-store"} : {});
+  if(!r.ok) throw new Error(p + " → HTTP " + r.status);
+  return r.json();
+}
+
+function ev(e, kind){
+  const u = safeUrl(e.url);
+  const who = e.show ? `<span class="who">${esc(e.show)}</span>` : "";
+  let h = `<p>${who}${esc(e.text)}${u ? `<a href="${u}" target="_blank" rel="noreferrer">${kind} ↗</a>` : ""}</p>`;
+  if(e.note) h += `<p class="note">${esc(e.note)}</p>`;
+  if(e.img && safeUrl(e.img)) h += `<img src="${safeUrl(e.img)}" alt="${esc(e.text)}" loading="lazy">`;
+  return h;
+}
+
+function render(d){
+  const i = DAYS.findIndex(x => x.date === d.date);
+  $("#prev").disabled = i >= DAYS.length - 1;
+  $("#next").disabled = i <= 0;
+  $("#pick").value = d.date;
+  const s = d.sources || {};
+  $("#meta").innerHTML = [`${esc(d.date)}（${esc(d.weekday || "")}）`,
+    `新聞 ${esc(s.news?.date || "—")}`, `Podcast ${esc(s.podcast?.date || "—")}`, `五圖 ${esc(s.chart?.date || "—")}`]
+    .map(x => `<span>${x}</span>`).join("");
+  $("#headline").textContent = d.headline || "";
+  const t = d.thermo || {};
+  $("#tv").textContent = t.v ?? "—";
+  $("#tprev").textContent = t.prev != null ? `前一天 ${t.prev}，${t.v - t.prev >= 0 ? "+" : ""}${t.v - t.prev}` : "";
+  $("#tbar").style.width = (t.v || 0) + "%";
+  $("#tmark").style.left = (t.prev ?? t.v ?? 0) + "%";
+  $("#why").textContent = t.why || "";
+  $("#snap").innerHTML = (d.snap || []).map(x => `<div><small>${esc(x.k)}</small><b class="num">${esc(x.v)}</b><em class="num">${esc(x.d)}</em></div>`).join("");
+  const js = d.judgments || [];
+  $("#mx").innerHTML = js.map((j, n) => `<tr><td><a href="#${esc(j.id)}"><span class="chip ${ST[j.status]?.[1] || ""}">${ST[j.status]?.[0] || esc(j.status)}</span>${n+1}. ${esc(j.short)}</a></td>` +
+    SRC.map(([k]) => `<td class="d"><span class="dot${(j.evidence?.[k] || []).length ? " on" : ""}" aria-label="${(j.evidence?.[k] || []).length ? "有" : "無"}"></span></td>`).join("") + `</tr>`).join("");
+
+  let h = `<h2>${js.length} 個判斷</h2><p class="lede">每張卡先給判斷和做法，再列三個來源的證據。狀態標籤是跟前一天比的變化。</p>`;
+  h += js.map((j, n) => `<article class="card ${j.status === "div" ? "div" : ""}" id="${esc(j.id)}">
+    <div class="ch"><span class="n num">${n+1}</span><div><span class="chip ${ST[j.status]?.[1] || ""}">${ST[j.status]?.[0] || esc(j.status)}</span><h3>${esc(j.title)}</h3></div></div>
+    <div class="view"><b>做法：</b>${esc(j.action)}</div>
+    <div class="ev">${SRC.map(([k, name, kind]) => `<div><h4>${name}</h4>${
+      (j.evidence?.[k] || []).length ? j.evidence[k].map(e => ev(e, kind)).join("") : `<p class="none">這一則沒有這個來源的證據。</p>`}</div>`).join("")}</div>
+  </article>`).join("");
+
+  h += `<div class="split"><section><h2>今天要對答案</h2><ol class="watch">${(d.watch || []).map(w => `<li><b>${esc(w.when)}</b>　${esc(w.what)}</li>`).join("")}</ol></section>
+    <section><h2>昨天的問題，對答案</h2>${(d.review || []).length ? `<ul class="rv">${d.review.map(r => `<li><span class="vd ${esc(r.verdict)}">${esc(r.verdict)}</span>${esc(r.q)}${r.note ? `<br><span style="color:var(--mute);font-size:14px">${esc(r.note)}</span>` : ""}</li>`).join("")}</ul>` : `<p class="lede">這是第一期，還沒有前一天的問題。</p>`}
+    ${(d.folded || []).length ? `<details><summary>沒有變化，已折疊（${d.folded.length} 項）</summary><ul>${d.folded.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>` : ""}
+    ${(d.about?.gaps || []).length ? `<details><summary>本期附註</summary><ul>${d.about.gaps.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p style="color:var(--mute);font-size:14px">${esc(d.about.run || "")}</p></details>` : ""}
+    </section></div>`;
+  $("#main").innerHTML = h;
+}
+
+async function load(date){
+  const e = DAYS.find(x => x.date === date) || DAYS[0];
+  try{ DOC = await J(e.file); render(DOC); if(location.hash.slice(1) !== e.date && !/^#j\d/.test(location.hash)) history.replaceState(null, "", "#" + e.date); }
+  catch(err){ $("#main").innerHTML = `<div class="empty">這一期讀不到：${esc(err.message)}</div>`; }
+}
+
+(async () => {
+  try{
+    const idx = await J("data/index.json", true);
+    DAYS = (idx.days || []).slice().sort((a, b) => b.date.localeCompare(a.date));
+    if(!DAYS.length) throw new Error("index.json 沒有任何一期");
+    $("#pick").innerHTML = DAYS.map(d => `<option value="${esc(d.date)}">${esc(d.date)}（${esc(d.weekday || "")}）</option>`).join("");
+    $("#pick").onchange = () => load($("#pick").value);
+    $("#prev").onclick = () => { const i = DAYS.findIndex(x => x.date === DOC.date); if(DAYS[i+1]) load(DAYS[i+1].date); };
+    $("#next").onclick = () => { const i = DAYS.findIndex(x => x.date === DOC.date); if(DAYS[i-1]) load(DAYS[i-1].date); };
+    const want = location.hash.slice(1);
+    await load(/^\d{4}-\d{2}-\d{2}$/.test(want) ? want : DAYS[0].date);
+  }catch(err){
+    $("#meta").textContent = ""; $("#main").innerHTML = `<div class="empty">索引讀不到：${esc(err.message)}</div>`;
+  }
+})();
+}
+</script>
+</body>
+</html>
