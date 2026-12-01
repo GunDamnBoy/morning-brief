@@ -88,13 +88,26 @@ FAIL 必須是 0 才能往下走。WARN 照實寫進 `about.gaps`。
 python3 make_index.py "data/$D.json" --digest work/digest.json
 ```
 
-## 6. 發布
+## 6. 交件（不要 git push）
+
+這個 repo 由 Mac mini 上的 launchd（`com.kenny.morningbriefpush`）每 5 分鐘推上 GitHub。
+排程輪次**不 push**，只把兩個檔交到 Mac mini：
 
 ```bash
-git add data/ && git commit -q -m "data: 晨報 $D" && git push
+mkdir -p /mnt/user-data/outputs && cp "data/$D.json" data/index.json /mnt/user-data/outputs/
 ```
 
-只提交 `data/`。程式或規格有問題就在回報裡寫出來，**不要在每日輪次裡改程式或這份規格**。
+再用 `device_commit_files` 寫進 Mac mini（`force` 不要開）：
+
+| stagedPath | devicePath |
+|---|---|
+| `/mnt/user-data/outputs/$D.json` | `~/morning-brief/data/$D.json` |
+| `/mnt/user-data/outputs/index.json` | `~/morning-brief/data/index.json` |
+
+`written` 要有兩筆。被拒絕就把原因寫進回報，不要重試超過一次。
+Mac mini 連不到時，回報寫「交件失敗：Mac mini 未連線」，並附上 headline。
+
+只交 `data/`。程式或規格有問題就在回報裡寫出來，**不要在每日輪次裡改程式或這份規格**。
 
 ## 7. 回報
 
@@ -104,4 +117,4 @@ git add data/ && git commit -q -m "data: 晨報 $D" && git push
 2. 5 個判斷的 `short` 與狀態。
 3. 昨天 watch 的對答案結果（應驗／落空／未決各幾條）。
 4. check 的結果與 `about.gaps`。
-5. 網站連結：https://gundamnboy.github.io/morning-brief/
+5. 網站連結：https://gundamnboy.github.io/morning-brief/（交件後約 5–10 分鐘更新）
