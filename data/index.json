@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-01T14:10:15+08:00",
- "updatedLabel": "12/01 14:10",
- "count": 1,
+ "updated": "2026-12-02T09:11:36+08:00",
+ "updatedLabel": "12/02 09:11",
+ "count": 2,
  "days": [
+  {
+   "date": "2026-12-02",
+   "weekday": "三",
+   "file": "data/2026-12-02.json",
+   "headline": "反彈過了第一道關卡，但 10 年期站上 5%，利率是反彈的上限",
+   "thermo": 32,
+   "judgments": [
+    {
+     "short": "利率是反彈上限",
+     "status": "up"
+    },
+    {
+     "short": "長債押注出現背離",
+     "status": "div"
+    },
+    {
+     "short": "AI 下一關是融資",
+     "status": "up"
+    },
+    {
+     "short": "輝達尾部比價格厚",
+     "status": "div"
+    },
+    {
+     "short": "台股撐盤換投信",
+     "status": "down"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "div": 2,
+    "down": 1
+   }
+  },
   {
    "date": "2026-12-01",
    "weekday": "二",
