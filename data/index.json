@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-02T09:11:36+08:00",
- "updatedLabel": "12/02 09:11",
- "count": 2,
+ "updated": "2026-12-03T09:10:20+08:00",
+ "updatedLabel": "12/03 09:10",
+ "count": 3,
  "days": [
+  {
+   "date": "2026-12-03",
+   "weekday": "四",
+   "file": "data/2026-12-03.json",
+   "headline": "指數持平是假象：升息路徑變紮實，資金正撤出晶片股，先不加碼",
+   "thermo": 31,
+   "judgments": [
+    {
+     "short": "升息路徑變紮實",
+     "status": "up"
+    },
+    {
+     "short": "長債加碼再等",
+     "status": "down"
+    },
+    {
+     "short": "AI 改逐家驗證",
+     "status": "turn"
+    },
+    {
+     "short": "輝達風險轉向中國",
+     "status": "up"
+    },
+    {
+     "short": "台股只剩台積電撐",
+     "status": "down"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "down": 2,
+    "turn": 1
+   }
+  },
   {
    "date": "2026-12-02",
    "weekday": "三",
