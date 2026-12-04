@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-03T09:10:20+08:00",
- "updatedLabel": "12/03 09:10",
- "count": 3,
+ "updated": "2026-12-04T09:10:00+08:00",
+ "updatedLabel": "12/04 09:10",
+ "count": 4,
  "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "五",
+   "file": "data/2026-12-04.json",
+   "headline": "費半重回萬點但殖利率同步升：反彈要挑標的，非農前不追價",
+   "thermo": 33,
+   "judgments": [
+    {
+     "short": "股債押注相反",
+     "status": "div"
+    },
+    {
+     "short": "固收守 2–5 年",
+     "status": "up"
+    },
+    {
+     "short": "晶片反彈要挑",
+     "status": "up"
+    },
+    {
+     "short": "輝達風險移到國會",
+     "status": "up"
+    },
+    {
+     "short": "台股反彈缺量",
+     "status": "turn"
+    }
+   ],
+   "status": {
+    "div": 1,
+    "up": 3,
+    "turn": 1
+   }
+  },
   {
    "date": "2026-12-03",
    "weekday": "四",
