@@ -1,9 +1,44 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-04T09:10:00+08:00",
- "updatedLabel": "12/04 09:10",
- "count": 4,
+ "updated": "2026-12-05T09:09:45+08:00",
+ "updatedLabel": "12/05 09:09",
+ "count": 5,
  "days": [
+  {
+   "date": "2026-12-05",
+   "weekday": "六",
+   "file": "data/2026-12-05.json",
+   "headline": "輝達變財報風險、非農轉負：債市回來避險，AI 部位降集中、不攤平",
+   "thermo": 26,
+   "judgments": [
+    {
+     "short": "非農鴿、Fed 鷹",
+     "status": "div"
+    },
+    {
+     "short": "輝達變財報風險",
+     "status": "up"
+    },
+    {
+     "short": "AI 改問誰賺錢",
+     "status": "up"
+    },
+    {
+     "short": "台股量增破線",
+     "status": "turn"
+    },
+    {
+     "short": "避險轉向黃金",
+     "status": "new"
+    }
+   ],
+   "status": {
+    "div": 1,
+    "up": 2,
+    "turn": 1,
+    "new": 1
+   }
+  },
   {
    "date": "2026-12-04",
    "weekday": "五",
