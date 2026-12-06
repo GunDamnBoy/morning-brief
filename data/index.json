@@ -1,9 +1,44 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-05T09:09:45+08:00",
- "updatedLabel": "12/05 09:09",
- "count": 5,
+ "updated": "2026-12-06T09:09:16+08:00",
+ "updatedLabel": "12/06 09:09",
+ "count": 6,
  "days": [
+  {
+   "date": "2026-12-06",
+   "weekday": "日",
+   "file": "data/2026-12-06.json",
+   "headline": "輝達失去估值錨、金卡在 3,800：FOMC 週守中短債，AI 不攤平",
+   "thermo": 25,
+   "judgments": [
+    {
+     "short": "輝達無估值錨",
+     "status": "up"
+    },
+    {
+     "short": "台廠需求≠合規",
+     "status": "div"
+    },
+    {
+     "short": "點陣圖定斜率",
+     "status": "up"
+    },
+    {
+     "short": "金 3,800 是壓力",
+     "status": "down"
+    },
+    {
+     "short": "比特幣成風險源",
+     "status": "new"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "div": 1,
+    "down": 1,
+    "new": 1
+   }
+  },
   {
    "date": "2026-12-05",
    "weekday": "六",

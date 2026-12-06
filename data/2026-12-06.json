@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-06",
+ "weekday": "日",
+ "built": "2026-12-06T09:09:14+08:00",
+ "headline": "輝達失去估值錨、金卡在 3,800：FOMC 週守中短債，AI 不攤平",
+ "thermo": {
+  "v": 25,
+  "prev": 26,
+  "why": "下調 1 格。週末沒有新收盤，降的一格來自週末新事實：比特幣跌破 5 萬，輝達確定未交 10-Q，台灣出貨合規被點名。沒有降更多：10 年期 5.016%、1 月前至少兩碼 69.7%，利率緩衝原封未動。"
+ },
+ "snap": [
+  {
+   "k": "標普 500",
+   "v": "7,297.07",
+   "d": "週末無新收盤｜沿用 12-04"
+  },
+  {
+   "k": "美 10 年期",
+   "v": "5.016%",
+   "d": "沿用 12-04｜2 年期 4.806%"
+  },
+  {
+   "k": "COMEX 金 2 月",
+   "v": "3,783.3",
+   "d": "+12.4｜結算未站上 3,800"
+  },
+  {
+   "k": "WTI 1 月",
+   "v": "83.15",
+   "d": "−1.21｜布蘭特 2 月 91.63"
+  },
+  {
+   "k": "比特幣",
+   "v": "< 5 萬美元",
+   "d": "IBD：週五一度約 4.5 萬"
+  }
+ ],
+ "judgments": [
+  {
+   "id": "j1",
+   "status": "up",
+   "short": "輝達無估值錨",
+   "title": "輝達 10-Q 補交前沒有可信的估值錨：AI 硬體降集中，不攤平",
+   "action": "10-Q 補交前不加碼輝達，反彈也不回補。費半收復 10,000 前，半導體只減不加。12/9 前仍未補交，AI 硬體降到目標權重以下。補交後數字無更正，才考慮回補。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N3",
+      "text": "輝達未在美東 12-04 期限交 10-Q，週五收 138.81 美元、跌 7.81%，盤後 133.62。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-06/overview"
+     },
+     {
+      "ref": "N77",
+      "text": "輝達自揭內控重大缺失；台灣總部客戶季營收 303 億美元，占 1,158 億美元逾四分之一。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:allin-1:t1",
+      "text": "Chamath：輝達股價回漲約一兆美元，信用利差卻一路走高、沒有回落。",
+      "url": "https://podcasts.apple.com/us/podcast/id1502871393?i=1000805794249",
+      "show": "All-In Podcast"
+     },
+     {
+      "ref": "P:profg-1:t2",
+      "text": "Elson：單押 AI 的 neo-cloud 已跌 67%–80%，明年會有倒閉案。",
+      "url": "https://podcasts.apple.com/us/podcast/id1744631325?i=1000805842930",
+      "show": "Prof G Markets"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C2",
+      "text": "12/4 費半 ETF 跌 6.45%，七週內第六次單日跌逾 6%。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-05/02-soxq-down-645-sixth-6pct-drop-since-oct-22.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "status": "div",
+   "short": "台廠需求≠合規",
+   "title": "台廠需求與合規要分開看：營收創高、外資在賣，41,000 收復前不加碼",
+   "action": "加權收盤收復 41,000 且外資停賣，才回補 AI 伺服器權值股。合規審查點名台廠，就降代工與品牌股曝險。台積電等 12/10 的 11 月營收，維持權重、不超配。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N40",
+      "text": "鴻海 11 月營收 1.26 兆元、年增 49.33%；雲端網路產品受 AI 拉貨月增顯著。",
+      "url": "https://news.cnyes.com/news/id/6681535"
+     },
+     {
+      "ref": "N5",
+      "text": "台股 12-04 收 40,963.46，外資賣超 412.18 億元；製造業 PMI 降到 58.6%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-06/overview"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t1",
+      "text": "Dawson：OpenAI 占微軟雲端訂單 40%、微軟占輝達營收 22%，上游一軟會沿鏈傳導。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000805741737",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C4",
+      "text": "12/4 KOSPI 跌 5.0%、三星跌 6.1%，一天跌掉近半週漲幅。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-05/04-kospi-down-5-after-six-up-week-still-up-66.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "status": "up",
+   "short": "點陣圖定斜率",
+   "title": "Fed 升一碼已定，明年斜率才是變數：債券守中短天期，等 CPI 落地",
+   "action": "新資金放 2–5 年期。點陣圖只多升一次且 11 月 CPI 月減，才分批拉長存續期間。點陣圖三次以上或 1 月前兩碼回到 80% 以上，不碰長債。決議前不大幅調整股債比。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N47",
+      "text": "Bloomberg Economics 估點陣圖中位數為明年再升兩次；10 年期 5.016%、2 年期 4.806%。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes"
+     },
+     {
+      "ref": "N10",
+      "text": "12/09 升一碼機率 98.2%；1/27 前至少累計兩碼 69.7%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-06/overview"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t4",
+      "text": "兩年期約 4.88%，隱含 2027 年再升息兩次；債券重拾避險功能。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000805741737",
+      "show": "Bloomberg Surveillance"
+     },
+     {
+      "ref": "P:bloomberg-2:t1",
+      "text": "McKee：Fed 不會因頭條改路線；時薪年增 3% 追不上預估 3.7% 的 CPI。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000805845746",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C1",
+      "text": "9–11 月非農平均 4.7 萬，低於近 12 個月的 6.3 萬。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-05/01-nfp-release.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j4",
+   "status": "down",
+   "short": "金 3,800 是壓力",
+   "title": "金價結算沒站上 3,800：避險買盤還在，利率不撐，分批不追",
+   "action": "黃金低於目標的客戶，等 12/10 CPI 後或回到 3,725 附近再分批。COMEX 收盤連兩天站上 3,800，才加快節奏。已達目標的維持權重。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N96",
+      "text": "COMEX 金 2 月結算 3,783.3 美元，比延遲報價 3,820.1 低 36.8 美元。",
+      "url": "https://www.cmegroup.com/markets/metals/precious/gold.settlements.html"
+     },
+     {
+      "ref": "N98",
+      "text": "GLD 持倉 1,034.433 噸，較 12-01 增約 2.85 噸，資金仍小幅流入。",
+      "url": "https://www.spdrgoldshares.com/usa/gld/"
+     },
+     {
+      "ref": "N1",
+      "text": "Merk 指輝達首波重挫時黃金同步下跌；印度銀行向黃金貸款戶追繳保證金。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-06/overview"
+     }
+    ],
+    "podcast": [],
+    "chart": [
+     {
+      "ref": "C3",
+      "text": "GLD 自 11/20 低點反彈 7.4%；10 年期實質利率升到 2.95%，追平 2015 年以來最高。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-05/03-real-yield-at-high-gold-up-74-from-low.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j5",
+   "status": "new",
+   "short": "比特幣成風險源",
+   "title": "量子加密疑慮讓比特幣從避險變風險源：不攤平，避開槓桿囤幣股",
+   "action": "加密部位限在可承受全損的比例，跌破 4.5 萬也不攤平。避開 Strategy 這類槓桿囤幣股。網安股急漲後等整理，不追全板塊。週末比特幣當週一開盤的風險溫度計。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N11",
+      "text": "比特幣跌入 4 萬美元區間；現貨 ETF 剔除 GBTC 後帳面虧損約 350 億美元。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-06/overview"
+     },
+     {
+      "ref": "N34",
+      "text": "Strategy 兩年待付 87 億美元、現金僅約 45 億；STRC 優先股兩天跌 12%。",
+      "url": "https://www.investors.com/news/mstr-stock-bitcoin-crash-jolts-strategy-digital-credit-fantasy/"
+     },
+     {
+      "ref": "N33",
+      "text": "NSA 催加速抗量子加密，網安股單週漲逾 18%、創紀錄。",
+      "url": "https://wallstreetcn.com/articles/3787418"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:allin-1:t5",
+      "text": "Chamath：比特幣價格反映的是「何時被破」，不是「是否被破」。",
+      "url": "https://podcasts.apple.com/us/podcast/id1502871393?i=1000805794249",
+      "show": "All-In Podcast"
+     }
+    ],
+    "chart": []
+   }
+  }
+ ],
+ "watch": [
+  {
+   "when": "台北 12/07 07:00",
+   "what": "Globex 重新開盤：標普期貨是漲是跌；比特幣能否守住 4.5 萬；USD/JPY 是否升破 161.47。"
+  },
+  {
+   "when": "台北 12/07 13:30",
+   "what": "台股收盤：加權能否收復 41,000；外資是否連兩天賣超；投信是否連 10 買。"
+  },
+  {
+   "when": "美東 12/09 前",
+   "what": "輝達是否在寬限期內補交 10-Q；費半能否收復 10,000；VIX 能否回到 20 以下。"
+  },
+  {
+   "when": "12/09（三）–12/10（四）",
+   "what": "FOMC 點陣圖中位數是否為明年再升兩次以上；博通營收與 AI 指引是否優於預估；11 月 CPI 是否月減。"
+  }
+ ],
+ "review": [
+  {
+   "q": "CME 12-04 官方結算：金 2 月是否收在 3,800 之上；WTI 1 月是否守住 83。",
+   "verdict": "落空",
+   "note": "金 2 月結算 3,783.3，比延遲報價低 36.8 美元、未站上 3,800；WTI 1 月 83.15 守住 83 這半題成立。"
+  },
+  {
+   "q": "台股收盤：加權能否收復 41,000；外資是否連兩天賣超；新台幣是否守在 33 以內。",
+   "verdict": "未決",
+   "note": "12/07 才開盤；週末沿用加權 40,963.46、外資賣超 412.18 億元。"
+  },
+  {
+   "q": "輝達是否在 5 個日曆日寬限期內補交 10-Q；費半能否收復 10,000；VIX 能否回到 20 以下。",
+   "verdict": "未決",
+   "note": "輝達確定未在 12-04 期限交 10-Q，寬限期內是否補交待觀察；費半仍是 9,362.48。"
+  },
+  {
+   "q": "FOMC 是否升一碼並暗示 1 月續升；博通營收是否高於 349 億美元；11 月 CPI 是否月減。",
+   "verdict": "未決",
+   "note": "12/09 才決議；升一碼機率 98.2%，Bloomberg Economics 估點陣圖明年再升兩次。"
+  }
+ ],
+ "folded": [
+  "油價：WTI 1 月結算 83.15 守住 83，近月仍逆價差；柴油單日跌約 3.6%，需求降溫在吃掉荷莫茲溢價。能源部位維持中性。",
+  "AI 誰賺錢：Ramp 資料顯示前沿模型標價七週跌 20%，用量成長、模型公司營收沒跟上。前一期判斷不變，等 12/9 博通財報。",
+  "撥款：12/11 期限前有三條路，兩黨都不想假期前關門；變數是伊朗戰費條款跟不跟車。",
+  "被動盤：0050、0056 換股 12/18 收盤後生效；Anthropic 12/21 納入那指 100。這兩天尾盤量能會放大。"
+ ],
+ "sources": {
+  "news": {
+   "date": "2026-12-06",
+   "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-06/overview"
+  },
+  "podcast": {
+   "date": "2026-12-06",
+   "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-06"
+  },
+  "chart": {
+   "date": "2026-12-05",
+   "url": "https://gundamnboy.github.io/chart-of-the-day/"
+  }
+ },
+ "about": {
+  "run": "排程輪次：prepare.py 取數（exit 0，214 則素材），讀完 digest.md，寫 5 個判斷，前一期 4 條 watch 逐條對答案，check.py 後補連結、重建索引。約 15 分鐘。",
+  "gaps": [
+   "五圖用 12-05 那一期（資料到 12/4）：當天的五圖 11:45 才發布。",
+   "週末沒有新的美股、台股與 FRED 資料點：標普、10 年期、加權沿用 12-04 收盤，高收益 OAS 3.48% 仍是 12-03 資料。",
+   "USD/JPY「站上 161」出自野村週報轉述，不是報價源；161.47 前高是否被突破未證實。",
+   "j4 沒有 Podcast 證據：本期 Podcast 沒有談黃金。j5 沒有五圖證據。"
+  ]
+ }
+}
