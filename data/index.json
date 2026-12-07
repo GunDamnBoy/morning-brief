@@ -1,9 +1,45 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-06T09:09:16+08:00",
- "updatedLabel": "12/06 09:09",
- "count": 6,
+ "updated": "2026-12-07T09:09:32+08:00",
+ "updatedLabel": "12/07 09:09",
+ "count": 7,
  "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "一",
+   "file": "data/2026-12-07.json",
+   "headline": "輝達風險轉到合規、Fed 斜率分歧：守中短債，避險用金不用幣",
+   "thermo": 27,
+   "judgments": [
+    {
+     "short": "輝達刑事轉合規",
+     "status": "down"
+    },
+    {
+     "short": "台廠合規長期化",
+     "status": "up"
+    },
+    {
+     "short": "Fed 斜率分歧",
+     "status": "div"
+    },
+    {
+     "short": "記憶體挑產品",
+     "status": "new"
+    },
+    {
+     "short": "避險選金不選幣",
+     "status": "turn"
+    }
+   ],
+   "status": {
+    "down": 1,
+    "up": 1,
+    "div": 1,
+    "new": 1,
+    "turn": 1
+   }
+  },
   {
    "date": "2026-12-06",
    "weekday": "日",
