@@ -1,9 +1,44 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-07T09:09:32+08:00",
- "updatedLabel": "12/07 09:09",
- "count": 7,
+ "updated": "2026-12-08T09:09:21+08:00",
+ "updatedLabel": "12/08 09:09",
+ "count": 8,
  "days": [
+  {
+   "date": "2026-12-08",
+   "weekday": "二",
+   "file": "data/2026-12-08.json",
+   "headline": "台股跌在槓桿不在外資、輝達風險制度化：先降 AI 集中度，等 10-Q 與點陣圖",
+   "thermo": 20,
+   "judgments": [
+    {
+     "short": "台股去槓桿",
+     "status": "new"
+    },
+    {
+     "short": "輝達折價延續",
+     "status": "div"
+    },
+    {
+     "short": "債守中短天期",
+     "status": "div"
+    },
+    {
+     "short": "減傳統DRAM",
+     "status": "up"
+    },
+    {
+     "short": "黃金先觀望",
+     "status": "down"
+    }
+   ],
+   "status": {
+    "new": 1,
+    "div": 2,
+    "up": 1,
+    "down": 1
+   }
+  },
   {
    "date": "2026-12-07",
    "weekday": "一",
