@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-09",
+ "weekday": "三",
+ "built": "2026-12-09T09:25:00+08:00",
+ "headline": "指數止跌、籌碼沒跟上：AI 硬體不攤平，債券在 5% 分批拉中天期",
+ "thermo": {
+  "v": 24,
+  "prev": 20,
+  "why": "上調 4 格。標普守住 7,222、VIX 回到 22 以下，10 年期標售在 5% 附近有人接。只回升 4 格，因為外資連 3 賣、融資反增，費半連三黑，高收益利差也在擴大。FOMC 與 CPI 揭曉前不再往上加。"
+ },
+ "snap": [
+  {
+   "k": "標普 500",
+   "v": "7,257.08",
+   "d": "+0.48%｜守住 7,222.54"
+  },
+  {
+   "k": "台股加權",
+   "v": "38,976.81",
+   "d": "+90.53｜外資 −249.46 億、連 3 賣"
+  },
+  {
+   "k": "費城半導體",
+   "v": "8,933.82",
+   "d": "−0.65%｜連三黑、VIX 21.83"
+  },
+  {
+   "k": "美 10 年期",
+   "v": "5.016%",
+   "d": "標售得標 4.977%｜2 年期 4.824%"
+  },
+  {
+   "k": "美高收益 OAS",
+   "v": "3.63%",
+   "d": "前值 3.55%｜11/25 高點 3.77%"
+  }
+ ],
+ "judgments": [
+  {
+   "id": "j1",
+   "status": "up",
+   "short": "輝達風險外溢",
+   "title": "輝達風險已從股價外溢到信用與台系合規：10-Q 落地前 AI 硬體不攤平",
+   "action": "美東 12/9 未補交 10-Q 或宣布重編，AI 硬體降到目標權重以下。補交且不重編、費半連兩天收紅，才分批回補。持有 AI 公司債或高收益基金的客戶，檢查新雲端業者曝險。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N11",
+      "text": "司法部追加起訴走私案，台灣檢方起訴 9 人走私 130 台 B300。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-09/overview"
+     },
+     {
+      "ref": "N89",
+      "text": "輝達 5 年期 CDS 約 135.7 基點，年初至今升逾 290%。",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+     },
+     {
+      "ref": "N1",
+      "text": "標普漲 0.48%，輝達卻連五跌收 129.86。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-09/overview"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:profg-1:t1",
+      "text": "錯過 10-Q 期限並承認內控重大缺失，問題轉向財報可信度。",
+      "url": "https://podcasts.apple.com/us/podcast/id1744631325?i=1000806346310",
+      "show": "Prof G Markets"
+     },
+     {
+      "ref": "P:bloomberg-2:t3",
+      "text": "背離：Mauboussin 認為負自由現金流無妨，看 2027 到 2029 年報酬率回升。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000806391113",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": []
+   }
+  },
+  {
+   "id": "j2",
+   "status": "turn",
+   "short": "台股籌碼轉弱",
+   "title": "台股止跌只是技術面：外資轉為主賣方、融資回升，反彈先降槓桿",
+   "action": "持有正 2 槓桿 ETF 的客戶趁反彈降槓桿。外資賣超收斂到 107 億以下、融資轉減，才分批回補。加權跌破 12/8 盤中低點 38,243，再降一級。信用戶在站回 39,000 前提高維持率。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N9",
+      "text": "加權漲 90.53 點收 38,976.81，外資賣超 249.46 億、連 3 賣。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-09/overview"
+     },
+     {
+      "ref": "N45",
+      "text": "外資賣最多的是兩檔正 2，各 3.41 萬張、2.51 萬張。",
+      "url": "https://news.cnyes.com/news/id/6685050"
+     },
+     {
+      "ref": "N48",
+      "text": "融資增 14.54 億元至 4,290.95 億元，籌碼流向散戶。",
+      "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261208&selectType=MS&response=json"
+     }
+    ],
+    "podcast": [],
+    "chart": [
+     {
+      "ref": "C5",
+      "text": "加權一天跌 5.07%，吐回 11/23 以來反彈的五成。",
+      "note": "五圖寫外資只賣 107 億元，是 12/7 的數字；12/8 已擴大到 249.46 億。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-08/05-taiex-gives-back-half-of-rebound-in-one-day.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "status": "div",
+   "short": "5%分批拉中天期",
+   "title": "10 年期標售證明 5% 有真實買盤：中天期分批加，10 年以上等點陣圖",
+   "action": "10 年期在 5% 上下時，新資金分批加 5–7 年期。點陣圖 2027 年再升兩次以上，停手、不碰 10 年以上。點陣圖只再升一次且 CPI 年增低於 4.0%，才把存續期間拉長到 10 年。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N53",
+      "text": "得標 4.977%、投標倍數 2.64，交易商只吸收 4.0%。",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261208_2.pdf"
+     },
+     {
+      "ref": "N57",
+      "text": "12/9 升一碼機率 96.5%，1/27 累計兩碼 70.0%。",
+      "url": "https://www.investing.com/central-banks/fed-rate-monitor"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t2",
+      "text": "Schwab 預期本週與明年第一季各升一次，高利率守得久。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000806209957",
+      "show": "Bloomberg Surveillance"
+     },
+     {
+      "ref": "P:profg-1:t5",
+      "text": "背離：失業率降到 4% 是因勞動力萎縮 17.8 萬人，緊縮恐過頭。",
+      "url": "https://podcasts.apple.com/us/podcast/id1744631325?i=1000806346310",
+      "show": "Prof G Markets"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C4",
+      "text": "3 個月國庫券 4.23%、今年最高，2 年期 4.79%。",
+      "note": "五圖資料到 12/4；新聞站 12/8 的 2 年期是 4.824%。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-08/04-3m-bill-at-423-hugs-post-hike-ceiling.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j4",
+   "status": "div",
+   "short": "記憶體見頂未完",
+   "title": "記憶體見頂訊號與長約、買回並存：減傳統 DRAM 不變，買回題材不追",
+   "action": "傳統 DRAM 比重高的部位，反彈接近 12/3 收盤時降回目標權重。美光跌破 11/20 低點，全面檢討記憶體部位。記憶體只留 HBM 與企業級 SSD 受惠者。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N103",
+      "text": "美光買回禁令解除，Melius 估一年可買回約 15% 市值。",
+      "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf"
+     },
+     {
+      "ref": "N37",
+      "text": "資料中心業者願付最高達平時市價 10 倍搶記憶體。",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=66a7ce4e-c8c2-4735-8446-bde36aa23203"
+     }
+    ],
+    "podcast": [],
+    "chart": [
+     {
+      "ref": "C1",
+      "text": "背離：美光比 6/25 高點低 44.1%，三星低 48.8%，降評只是追認。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-08/01-micron-down-44pct-before-memory-peak-call.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j5",
+   "status": "new",
+   "short": "資金輪動非科技",
+   "title": "資金離開 AI 硬體、沒離開股市：用非科技與等權平衡，台股挑營收硬的組裝與材料",
+   "action": "科技超配的客戶，新資金放非科技或等權重部位。台股把廣達、緯創、南亞、欣興列回補名單，外資止住連賣才動手。不把科技股低本益比當一次加碼的理由。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N33",
+      "text": "費半本季重挫逾 29%，標普除科技 ETF 本季漲近 4%。",
+      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5"
+     },
+     {
+      "ref": "N5",
+      "text": "廣達 11 月營收年增 91.89%，緯創年增 99.86%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-09/overview"
+     },
+     {
+      "ref": "N27",
+      "text": "背離：Slimmon 指科技 EPS 預估上修 81%、股價只漲 3.3%，是買點。",
+      "url": "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t1",
+      "text": "Gordon 認為科技獲利預估下修還沒反映完，非科技相對表現值得留意。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000806209957",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C2",
+      "text": "台韓兩天合計跌 7.51% 對 5.33%，共同風險是半導體集中度。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-08/02-kospi-fell-a-day-before-taiex.png"
+     }
+    ]
+   }
+  }
+ ],
+ "watch": [
+  {
+   "when": "台北 12/09 13:30",
+   "what": "台股收盤：加權能否守住 38,976.81；外資是否連 4 賣、賣超是否小於 249.46 億；融資是否轉減。"
+  },
+  {
+   "when": "台北 12/10 03:00–清晨",
+   "what": "FOMC 是否升一碼至 4.00–4.25%、點陣圖 2027 年再升幾次；標普能否守住 7,257.08；費半能否止住連三黑。"
+  },
+  {
+   "when": "美東 12/09",
+   "what": "輝達是否在期限內補交 10-Q；有無重編過去財報。"
+  },
+  {
+   "when": "台北 12/10 晚",
+   "what": "美國 11 月 CPI 年增是否低於 4.0%；黃仁勳眾院作證有無新的走私揭露。"
+  }
+ ],
+ "review": [
+  {
+   "q": "台股收盤：加權能否守住 38,886.28；外資賣超是否小於 107.07 億；投信是否轉回買超；融資是否續減。",
+   "verdict": "落空",
+   "note": "加權收 38,976.81 守住，但外資賣 249.46 億、投信賣 50.83 億、融資增 14.54 億，四項只過一項。"
+  },
+  {
+   "q": "美東 12/08 收盤：標普能否守住 7,222.54；費半能否收紅；VIX 能否低於 23.26；10 年期標售得標是否高於 5%。",
+   "verdict": "應驗",
+   "note": "標普收 7,257.08、VIX 21.83、標售得標 4.977% 未破 5%；只有費半跌 0.65% 沒收紅。"
+  },
+  {
+   "q": "輝達是否補交 10-Q；有無重編過去財報。",
+   "verdict": "未決",
+   "note": "截至取數仍未補交，期限是美東 12/09；司法部同日追加起訴走私案。"
+  },
+  {
+   "q": "FOMC 是否升一碼、點陣圖明年再升幾次；11 月 CPI 年增是否低於 4.0%。",
+   "verdict": "未決",
+   "note": "決議在台北 12/10 03:00；升一碼機率 96.5%，CPI 12/10 晚間公布。"
+  }
+ ],
+ "folded": [
+  "黃金：GLD 持倉減 1.42 噸、收 344.61 美元，FOMC 前觀望、沒有恐慌贖回。維持比重，點陣圖後再談加碼。",
+  "油價：布蘭特 2 月結算 89.89、跌破 90 美元，EIA 估 2027 年均價 85 美元。阿曼灣與卡達 LNG 船仍遇襲，能源維持中性。",
+  "中國：11 月出口年增 30.2%、進口增 41.8%，靠 AI 相關積體電路。外需強、內需弱沒變，陸股維持低配。",
+  "美國撥款：眾院推瘦身版 CR 至 3/19，12/11 撥款期限前停擺風險仍在。停擺若延後官方數據，FOMC 後的利率判讀會少一個依據。"
+ ],
+ "sources": {
+  "news": {
+   "date": "2026-12-09",
+   "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-09/overview"
+  },
+  "podcast": {
+   "date": "2026-12-09",
+   "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-09"
+  },
+  "chart": {
+   "date": "2026-12-08",
+   "url": "https://gundamnboy.github.io/chart-of-the-day/"
+  }
+ },
+ "about": {
+  "run": "排程輪次：prepare.py 取數（exit 0，197 則素材），讀完 digest.md，寫 5 個判斷，前一期 4 條 watch 逐條對答案，check.py 後補連結、重建索引。約 15 分鐘。",
+  "gaps": [
+   "五圖用 12-08 那一期（資料到 12/4–12/7）：當天的五圖 11:45 才發布。C5 的外資 107 億已被 12/8 的 249.46 億取代。",
+   "布蘭特、WTI 結算的 TRADE DATE 是 12-07；高收益 OAS 最新資料日 12-07。",
+   "新聞站當天 WSJ、NYT、IBD、Politico、Mint 五個網域讀不到，美國政治與亞太素材偏薄。",
+   "10 年期標售官方結果沒有發行前殖利率，尾差無法判定；中國 11 月 CPI／PPI 在台北 09:30 才公布，不在本期。",
+   "前一期 j1「台股跌的不是外資撤離」：12/8 外資賣超擴大到 249.46 億，本期 j2 改判為轉向。",
+   "j1、j4 沒有五圖證據；j2、j4 沒有 Podcast 證據。"
+  ]
+ }
+}
