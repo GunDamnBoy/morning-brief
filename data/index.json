@@ -1,9 +1,44 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-09T09:09:09+08:00",
- "updatedLabel": "12/09 09:09",
- "count": 9,
+ "updated": "2026-12-10T09:09:06+08:00",
+ "updatedLabel": "12/10 09:09",
+ "count": 10,
  "days": [
+  {
+   "date": "2026-12-10",
+   "weekday": "四",
+   "file": "data/2026-12-10.json",
+   "headline": "美國事件過關、台股籌碼未修：AI 曝險移往 ASIC 與電源，長債等 CPI",
+   "thermo": 30,
+   "judgments": [
+    {
+     "short": "輝達轉法律風險",
+     "status": "down"
+    },
+    {
+     "short": "台股等外資止賣",
+     "status": "up"
+    },
+    {
+     "short": "點陣圖鷹債市鴿",
+     "status": "div"
+    },
+    {
+     "short": "記憶體分岔",
+     "status": "div"
+    },
+    {
+     "short": "AI融資壓到信用",
+     "status": "new"
+    }
+   ],
+   "status": {
+    "down": 1,
+    "up": 1,
+    "div": 2,
+    "new": 1
+   }
+  },
   {
    "date": "2026-12-09",
    "weekday": "三",
