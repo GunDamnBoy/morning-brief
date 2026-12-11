@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-10T09:09:06+08:00",
- "updatedLabel": "12/10 09:09",
- "count": 10,
+ "updated": "2026-12-11T09:09:31+08:00",
+ "updatedLabel": "12/11 09:09",
+ "count": 11,
  "days": [
+  {
+   "date": "2026-12-11",
+   "weekday": "五",
+   "file": "data/2026-12-11.json",
+   "headline": "融資與利率雙殺：AI 減舉債部位，台股不追反彈，長債只開第一批",
+   "thermo": 16,
+   "judgments": [
+    {
+     "short": "AI融資壓力擴散",
+     "status": "up"
+    },
+    {
+     "short": "輝達折價延續",
+     "status": "div"
+    },
+    {
+     "short": "長債開第一批",
+     "status": "turn"
+    },
+    {
+     "short": "台股不追反彈",
+     "status": "up"
+    },
+    {
+     "short": "記憶體轉降溫",
+     "status": "turn"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "div": 1,
+    "turn": 2
+   }
+  },
   {
    "date": "2026-12-10",
    "weekday": "四",
