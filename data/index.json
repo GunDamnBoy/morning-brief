@@ -1,9 +1,44 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-11T09:09:31+08:00",
- "updatedLabel": "12/11 09:09",
- "count": 11,
+ "updated": "2026-12-12T09:09:33+08:00",
+ "updatedLabel": "12/12 09:09",
+ "count": 12,
  "days": [
+  {
+   "date": "2026-12-12",
+   "weekday": "六",
+   "file": "data/2026-12-12.json",
+   "headline": "價格止跌，利率與信用還在收緊：台股小量試單，長債與高收益不加",
+   "thermo": 14,
+   "judgments": [
+    {
+     "short": "長債停在第一批",
+     "status": "down"
+    },
+    {
+     "short": "台股小量試單",
+     "status": "turn"
+    },
+    {
+     "short": "AI信用壓力加劇",
+     "status": "up"
+    },
+    {
+     "short": "輝達底部分歧",
+     "status": "div"
+    },
+    {
+     "short": "記憶體只剩企業級",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "down": 1,
+    "turn": 1,
+    "up": 2,
+    "div": 1
+   }
+  },
   {
    "date": "2026-12-11",
    "weekday": "五",
