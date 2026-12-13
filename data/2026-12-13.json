@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-13",
+ "weekday": "日",
+ "built": "2026-12-13T09:09:13+08:00",
+ "headline": "停擺解除只拿掉尾部，G7 升息週才是考驗：長債、高收益、台股都不加碼",
+ "thermo": {
+  "v": 15,
+  "prev": 14,
+  "why": "上調 1 格。CR 過關、川普簽署，停擺尾部風險移除；WTI 結算跌到 77.20，通膨壓力略減。只升一格，因為利率與信用沒有鬆：1/27 升息機率仍是 83.5%，高收益利差貼著前高，KBW 銀行指數入熊。週末沒有股債收盤，這一格要等週一開盤檢驗。"
+ },
+ "snap": [
+  {
+   "k": "標普 500",
+   "v": "7,066.17",
+   "d": "週末無新收盤｜週跌約 3.2%、VIX 23.25"
+  },
+  {
+   "k": "美 10 年期",
+   "v": "4.895%",
+   "d": "與前一期相同｜週末無新報價"
+  },
+  {
+   "k": "WTI 1 月",
+   "v": "77.20",
+   "d": "−4.71（結算）｜布蘭特 2 月 84.77、−5.41"
+  },
+  {
+   "k": "LBMA 金定盤",
+   "v": "3,691.50",
+   "d": "−51.75、跌破 3,700｜COMEX 2 月結算 3,743.7"
+  },
+  {
+   "k": "美高收益 OAS",
+   "v": "3.76%",
+   "d": "與前一期相同（FRED 12-10）｜前高 3.77%"
+  }
+ ],
+ "judgments": [
+  {
+   "id": "j1",
+   "status": "div",
+   "short": "長債等升息週",
+   "title": "G7 同週升息、短端利率還沒見頂：長債維持第一批，第二批等 PPI 與升息週落地",
+   "action": "長債不加第二批，已買的第一批不砍。新資金放 2–5 年期與短債。12/15 PPI 月增高於 0%，第二批延後到 1/27 之後。10 年期跌破 4.80%、且 1/27 升息機率回落到 75% 以下，才重啟第二批。10 年期升破 5%，第一批減半。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N4",
+      "text": "Fed 升息至 4.00–4.25%，1/27 升息機率 83.5%，週末沒有新定價。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-13/overview"
+     },
+     {
+      "ref": "N10",
+      "text": "英、歐央行與日銀料同週升息，日銀料由 1.25% 升至 1.5%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-13/overview"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "PX2",
+      "text": "背離：Elson 把 30 年期 5.3% 當年度資產入場點，Gensler 認為殖利率還會走高。",
+      "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-13"
+     },
+     {
+      "ref": "P:bloomberg-1:t3",
+      "text": "運輸倉儲新進員工薪資年增約 10%，通膨來源不只在商品端。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000806996967",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C5",
+      "text": "美元兌日圓 160.55，離今年高點只剩 2.0%。",
+      "note": "五圖資料到 12/4；新聞站稱日圓已回到 161 附近。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-12/05-yen-160-55-two-pct-from-year-high-before-boj.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "status": "up",
+   "short": "信用壓力擴到銀行",
+   "title": "信用壓力從 AI 發債人擴散到銀行與商用不動產：高收益往高評級收斂，銀行股等財報",
+   "action": "高收益維持中性，往 BB 級與短天期收斂，CCC 部位出清。持有含 CMBS 收益型基金者，檢查零售與辦公物業比重。銀行股估值便宜但不承接，等 1 月第四季財報確認。高收益 OAS 突破 3.77%，高收益再減一級。投等 OAS 單週擴大逾 5 個基點，投等也調降。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N11",
+      "text": "KBW 銀行指數入熊，高收益 OAS 3.76%、距前高 3.77% 僅 1bp。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-13/overview"
+     },
+     {
+      "ref": "N84",
+      "text": "Destiny USA 的 CMBS 五個級別全數歸零，含曾獲 AAA 的 2.15 億美元。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout"
+     },
+     {
+      "ref": "N93",
+      "text": "背離：投等 OAS 0.97%，一週只擴 4 個基點，市場是挑信用而非全面撤離。",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:mib-1:t2",
+      "text": "背離：Gensler 認為風險在壽險與退休基金等非銀行放款人，銀行不是第一線。",
+      "url": "https://podcasts.apple.com/us/podcast/id730188152?i=1000807048277",
+      "show": "Masters in Business"
+     },
+     {
+      "ref": "P:allin-1:t3",
+      "text": "軟銀 CDS 飆升，新雲業者籌資受阻，壓力從股權傳到信用。",
+      "url": "https://podcasts.apple.com/us/podcast/id1502871393?i=1000807069725",
+      "show": "All-In Podcast"
+     }
+    ],
+    "chart": []
+   }
+  },
+  {
+   "id": "j3",
+   "status": "new",
+   "short": "AI減融資鏈留現金流",
+   "title": "AI 鏈內部分層：減靠融資擴張的新雲，留自有現金流的巨頭與資安",
+   "action": "新雲與無長約資料中心維持低於目標權重，CoreWeave 等被剔除個股不在 12/21 指數生效前承接。科技部位內的新增資金優先網安與現金流巨頭，網安今年漲幅已大，拉回分批。持有 QQQ 的客戶把 Anthropic 納入後的 AI 集中度算進配置檢視。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N6",
+      "text": "那指自 10 月高點最深跌約 18%，網安 ETF 同期逆勢漲約 6.5%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-13/overview"
+     },
+     {
+      "ref": "N27",
+      "text": "那斯達克 100 納入 Anthropic 等 5 檔、剔除 CoreWeave 等 5 檔。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:profg-1:t1",
+      "text": "Elson 看空新雲與 AI 新創融資鏈，看多有本業現金流的大型科技股。",
+      "url": "https://podcasts.apple.com/us/podcast/id1744631325?i=1000807110353",
+      "show": "Prof G Markets"
+     },
+     {
+      "ref": "P:mib-1:t3",
+      "text": "CoreWeave 約 770 億美元資產只有約 50 億美元權益。",
+      "url": "https://podcasts.apple.com/us/podcast/id730188152?i=1000807048277",
+      "show": "Masters in Business"
+     },
+     {
+      "ref": "P:bloomberg-2:t1",
+      "text": "背離：Chanos 預期修正會擴散到自稱受惠 AI 的「AI 受害者」。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000807112403",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": []
+   }
+  },
+  {
+   "id": "j4",
+   "status": "div",
+   "short": "台股試單不加碼",
+   "title": "台股基本面強、資金面弱：維持小量試單，等外資轉買與 BIS 新規落地再加第二批",
+   "action": "維持前一期三分之一的試單，只有台積電。第二批要三個條件同時成立：外資現貨連三日買超、外資台指期淨空單續降、新台幣止貶。台積電收盤跌破 2,000 元，試單停損。BIS 新規 12/15 生效後，半導體設備與材料鏈先不加碼。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N43",
+      "text": "台積電 11 月營收 5,619 億元、年增 63.5%，Q4 財測達成率約 67.8%。",
+      "url": "https://news.cnyes.com/news/id/6684556"
+     },
+     {
+      "ref": "N36",
+      "text": "背離：BIS 新規讓背面供電等四類技術改採全球許可，盟友也要逐案送審。",
+      "url": "https://news.cnyes.com/news/id/6691563"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t1",
+      "text": "Reinhard 提醒 1997 年半導體跌了五成，現在的三成跌幅可能還沒到底。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000806996967",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C1",
+      "text": "費半跌 4.68%，照常態台股約跌 1.6%，實際跌 5.31%，多跌來自外資撤出。",
+      "note": "五圖資料到 12/11；台股 12/12 起休市，最新仍是 12-11 收盤。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-12/01-sox-drop-taiwan-next-day-3x-usual.png"
+     },
+     {
+      "ref": "C3",
+      "text": "五日加權跌 10.13%、台積電跌 11.06%，KOSPI 只跌 3.38%。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-12/03-kospi-down-5pct-in-a-day-taiwan-10pct-in-a-week.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j5",
+   "status": "new",
+   "short": "能源回檔不轉空",
+   "title": "原油急跌是部位出清，不是需求轉弱：能源不停損也不加碼，超配者趁反彈降回目標",
+   "action": "能源股不在重挫後停損，也不在此加碼；比重高於目標者趁反彈降回目標權重。WTI 跌破 75.68 的盤中低點、且曲線轉為正價差，才把能源降到目標以下。航空、運輸等用油產業短線受惠，但荷莫茲風險仍在，能源避險部位不拆。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N1",
+      "text": "WTI 1 月結算 77.20、布蘭特 2 月 84.77，熱燃油裂解約 58.0 美元，與前一版相近。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-13/overview"
+     },
+     {
+      "ref": "N52",
+      "text": "背離：荷莫茲海峽油輪遇襲增加，航運風險並未消失。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-bets-blockade-will-make-iran-buckle-but-allies-skeptical"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t2",
+      "text": "Reinhard 認為 2027 年油價與關稅基期效應會讓通膨明顯降溫。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000806996967",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C2",
+      "text": "XLE 單日跌 4.81%，近三年 754 個交易日第 4 深，今年仍漲 34.2%。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-12/02-xle-down-4-8pct-fourth-worst-in-3y.png"
+     }
+    ]
+   }
+  }
+ ],
+ "watch": [
+  {
+   "when": "台北 12/14 07:00 起",
+   "what": "Globex 與亞洲匯市重新開盤：WTI 1 月是否跌破 77、再探 75.68；COMEX 金 2 月是否跌回 3,700 之下；USD/JPY 是否升破 162、有無干預。"
+  },
+  {
+   "when": "台北 12/14 盤後",
+   "what": "台股：外資現貨是否轉買超；外資台指期淨空單是否續降到 96,653 口以下；台積電是否守住 2,000 元。"
+  },
+  {
+   "when": "台北 12/15 清晨至晚間",
+   "what": "甲骨文財報是否交代約 200 億美元資金缺口、盤後波動是否超過 10%；美國 11 月 PPI 月增是否高於 0%；高收益 OAS 是否突破 3.77%。"
+  },
+  {
+   "when": "台北 12/17–12/18",
+   "what": "英國央行、ECB、日銀是否都升息；美光是否下修消費端記憶體展望；10 年期是否升破 5%。"
+  }
+ ],
+ "review": [
+  {
+   "q": "參院 CR 最終表決：是否通過、是否原版送白宮；聯邦政府有無撥款斷檔，斷檔是否在週末內結束。",
+   "verdict": "應驗",
+   "note": "參院 82 比 14 通過眾院原版，川普美東 12-12 簽署，撥款延至 2027-03-19，未出現斷檔。"
+  },
+  {
+   "q": "CME 12-11 官方結算：WTI 1 月是否低於 78；COMEX 金 2 月是否守在 3,700 之上。",
+   "verdict": "應驗",
+   "note": "WTI 1 月結算 77.20、COMEX 金 2 月結算 3,743.7，兩項都成立；但 LBMA 定盤 3,691.50 已跌破 3,700。"
+  },
+  {
+   "q": "台股：外資台指期淨空單是否續降到 96,653 口以下；外資現貨賣超是否縮到 100 億元以下；台積電是否守住 2,000 元。",
+   "verdict": "未決",
+   "note": "台股 12/12 起休市，最新仍是 12-11 收盤，答案在 12/14 盤後。"
+  },
+  {
+   "q": "甲骨文財報：是否交代約 200 億美元資金缺口如何補足、盤後波動是否超過 10%；高收益 OAS 是否突破 3.77%。",
+   "verdict": "未決",
+   "note": "財報在美東 12/14 盤後；OAS 仍是 12-10 資料點 3.76%，12-11 資料點美東 12/14 才發布。"
+  }
+ ],
+ "folded": [
+  "黃金：LBMA 定盤 3,691.50 跌破 3,700，COMEX 2 月結算仍守 3,743.7；GLD 一週只減約 0.57 噸。核心比重不動，升息週前不逢低加碼。",
+  "記憶體：美光自 11/20 低點反彈 27%，三星仍貼近低點；小摩估 2027 上半年報價見頂。美光反彈接近 10/30 水準先減一部分，12/17 財報前不加碼。",
+  "財政：停擺解除，但 CR 只撐到 2027-03-19，國防預算與伊朗戰費留給民主黨掌握的新國會。3/19 列進行事曆，之前不把短天期現金拉太低。",
+  "中美：川習 12/15 晚宴，白宮預告不會有貿易宣布；BIS 新規同日生效，休兵延長是基本盤，出口管制才是變數。"
+ ],
+ "sources": {
+  "news": {
+   "date": "2026-12-13",
+   "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-13/overview"
+  },
+  "podcast": {
+   "date": "2026-12-13",
+   "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-13"
+  },
+  "chart": {
+   "date": "2026-12-12",
+   "url": "https://gundamnboy.github.io/chart-of-the-day/"
+  }
+ },
+ "about": {
+  "run": "排程輪次：prepare.py 取數（exit 0，190 則素材），讀完 digest.md，寫 5 個判斷，前一期 4 條 watch 逐條對答案，check.py 後補連結、重建索引。約 15 分鐘。",
+  "gaps": [
+   "週日輪：美股、美債、外匯與台股週末都沒有新收盤，標普、10 年期沿用美東 12-11；唯一新價格是 CME 12-11 結算與 LBMA 12-11 定盤。",
+   "五圖用 12-12 那一期（資料到 12/4–12/11）：當天的五圖 11:45 才發布。C5 美元兌日圓 160.55 是 12/4 資料，新聞站稱已回到 161 附近。",
+   "FRED 高收益 OAS 仍是 12-10 資料點；Rate Monitor、GLD／GLDM 持倉週末無新資料點。",
+   "新聞站 WSJ、NYT、IBD、Politico.eu、Mint 本輪 0 篇（Chrome 權限提示無人按）；美國政治只靠 The Hill 與 Washington Post，亞太只有韓國稿。",
+   "j2、j3 沒有五圖證據。",
+   "前一期 j4（輝達底部分歧）與 j5（記憶體只剩企業級）本期沒有新的輝達素材，輝達不另立判斷；記憶體降為 folded，條件不變。"
+  ]
+ }
+}

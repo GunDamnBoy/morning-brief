@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-12T09:09:33+08:00",
- "updatedLabel": "12/12 09:09",
- "count": 12,
+ "updated": "2026-12-13T09:09:18+08:00",
+ "updatedLabel": "12/13 09:09",
+ "count": 13,
  "days": [
+  {
+   "date": "2026-12-13",
+   "weekday": "日",
+   "file": "data/2026-12-13.json",
+   "headline": "停擺解除只拿掉尾部，G7 升息週才是考驗：長債、高收益、台股都不加碼",
+   "thermo": 15,
+   "judgments": [
+    {
+     "short": "長債等升息週",
+     "status": "div"
+    },
+    {
+     "short": "信用壓力擴到銀行",
+     "status": "up"
+    },
+    {
+     "short": "AI減融資鏈留現金流",
+     "status": "new"
+    },
+    {
+     "short": "台股試單不加碼",
+     "status": "div"
+    },
+    {
+     "short": "能源回檔不轉空",
+     "status": "new"
+    }
+   ],
+   "status": {
+    "div": 2,
+    "up": 1,
+    "new": 2
+   }
+  },
   {
    "date": "2026-12-12",
    "weekday": "六",
