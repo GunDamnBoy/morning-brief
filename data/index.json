@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-13T09:09:18+08:00",
- "updatedLabel": "12/13 09:09",
- "count": 13,
+ "updated": "2026-12-14T09:09:43+08:00",
+ "updatedLabel": "12/14 09:09",
+ "count": 14,
  "days": [
+  {
+   "date": "2026-12-14",
+   "weekday": "一",
+   "file": "data/2026-12-14.json",
+   "headline": "期貨反彈不是見底：AI 融資與記憶體轉折未解，升息週前不追價",
+   "thermo": 15,
+   "judgments": [
+    {
+     "short": "債券回到中天期",
+     "status": "div"
+    },
+    {
+     "short": "高收益改放投等",
+     "status": "div"
+    },
+    {
+     "short": "AI融資裂縫擴大",
+     "status": "up"
+    },
+    {
+     "short": "台股試單不加碼",
+     "status": "div"
+    },
+    {
+     "short": "記憶體先減NAND",
+     "status": "new"
+    }
+   ],
+   "status": {
+    "div": 3,
+    "up": 1,
+    "new": 1
+   }
+  },
   {
    "date": "2026-12-13",
    "weekday": "日",
