@@ -1,9 +1,42 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-14T09:09:43+08:00",
- "updatedLabel": "12/14 09:09",
- "count": 14,
+ "updated": "2026-12-15T09:09:12+08:00",
+ "updatedLabel": "12/15 09:09",
+ "count": 15,
  "days": [
+  {
+   "date": "2026-12-15",
+   "weekday": "二",
+   "file": "data/2026-12-15.json",
+   "headline": "信用利差破前高、AI 資金缺口未補：反彈當再平衡，不追價",
+   "thermo": 12,
+   "judgments": [
+    {
+     "short": "高收益再減一級",
+     "status": "div"
+    },
+    {
+     "short": "存續期間停中天期",
+     "status": "div"
+    },
+    {
+     "short": "AI硬體再降一級",
+     "status": "up"
+    },
+    {
+     "short": "台股反彈不加碼",
+     "status": "div"
+    },
+    {
+     "short": "記憶體逢高調節",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "div": 3,
+    "up": 2
+   }
+  },
   {
    "date": "2026-12-14",
    "weekday": "一",
