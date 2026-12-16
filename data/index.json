@@ -1,9 +1,42 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-15T09:09:12+08:00",
- "updatedLabel": "12/15 09:09",
- "count": 15,
+ "updated": "2026-12-16T09:09:24+08:00",
+ "updatedLabel": "12/16 09:09",
+ "count": 16,
  "days": [
+  {
+   "date": "2026-12-16",
+   "weekday": "三",
+   "file": "data/2026-12-16.json",
+   "headline": "投資級利差破 1%、機構部位仍滿：反彈用來減碼，便宜不攤平",
+   "thermo": 9,
+   "judgments": [
+    {
+     "short": "投等也降改短債",
+     "status": "up"
+    },
+    {
+     "short": "中天期為主不追長",
+     "status": "div"
+    },
+    {
+     "short": "AI不攤平移雲端",
+     "status": "div"
+    },
+    {
+     "short": "台股守36000再說",
+     "status": "up"
+    },
+    {
+     "short": "美光財報前不加碼",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "up": 3,
+    "div": 2
+   }
+  },
   {
    "date": "2026-12-15",
    "weekday": "二",
