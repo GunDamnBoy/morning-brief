@@ -1,9 +1,42 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-16T09:09:24+08:00",
- "updatedLabel": "12/16 09:09",
- "count": 16,
+ "updated": "2026-12-17T09:09:30+08:00",
+ "updatedLabel": "12/17 09:09",
+ "count": 17,
  "days": [
+  {
+   "date": "2026-12-17",
+   "weekday": "四",
+   "file": "data/2026-12-17.json",
+   "headline": "股市止跌、利差續創高：反彈只拿來調回目標，信用沒背書前不加碼",
+   "thermo": 11,
+   "judgments": [
+    {
+     "short": "利差未停不碰BB",
+     "status": "up"
+    },
+    {
+     "short": "長端升不急拉長",
+     "status": "div"
+    },
+    {
+     "short": "反彈調回目標",
+     "status": "div"
+    },
+    {
+     "short": "台股V轉籌碼未跟",
+     "status": "div"
+    },
+    {
+     "short": "美光財報前停利",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "div": 3
+   }
+  },
   {
    "date": "2026-12-16",
    "weekday": "三",
