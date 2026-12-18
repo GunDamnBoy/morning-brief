@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-17T09:09:30+08:00",
- "updatedLabel": "12/17 09:09",
- "count": 17,
+ "updated": "2026-12-18T09:09:23+08:00",
+ "updatedLabel": "12/18 09:09",
+ "count": 18,
  "days": [
+  {
+   "date": "2026-12-18",
+   "weekday": "五",
+   "file": "data/2026-12-18.json",
+   "headline": "美股急彈靠回補、10 年期逼近 5%：反彈只用來調回目標，不追滿",
+   "thermo": 16,
+   "judgments": [
+    {
+     "short": "急彈只調回目標",
+     "status": "up"
+    },
+    {
+     "short": "長端逼5%不拉長",
+     "status": "div"
+    },
+    {
+     "short": "記憶體留核心落袋",
+     "status": "div"
+    },
+    {
+     "short": "內資行情不擴大",
+     "status": "div"
+    },
+    {
+     "short": "利差止寬不放寬",
+     "status": "down"
+    }
+   ],
+   "status": {
+    "up": 1,
+    "div": 3,
+    "down": 1
+   }
+  },
   {
    "date": "2026-12-17",
    "weekday": "四",

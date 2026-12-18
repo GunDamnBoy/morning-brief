@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-18",
+ "weekday": "五",
+ "built": "2026-12-18T09:09:18+08:00",
+ "headline": "美股急彈靠回補、10 年期逼近 5%：反彈只用來調回目標，不追滿",
+ "thermo": {
+  "v": 16,
+  "prev": 11,
+  "why": "上調 5。前一期押的股市與美光題大多應驗：標普收 7,196.60、VIX 跌到 20.38，美光數字全面過關，台灣央行如期升息。沒調更多，是因為利率與外資都沒點頭：10 年期盤後逼近 5%，1 月升息機率升到 88.2%，外資現貨續賣。"
+ },
+ "snap": [
+  {
+   "k": "標普 500",
+   "v": "7,196.60",
+   "d": "+3.19%｜前一期基準 6,974.08"
+  },
+  {
+   "k": "美 10 年期",
+   "v": "4.983%",
+   "d": "盤後｜收盤 4.971%，1/27 升息機率 88.2%"
+  },
+  {
+   "k": "美高收益 OAS",
+   "v": "3.89%",
+   "d": "FRED 12-16｜前值 3.91%，投資級 1.03%"
+  },
+  {
+   "k": "VIX",
+   "v": "20.38",
+   "d": "−14.26%｜前一期 23.77"
+  },
+  {
+   "k": "加權指數",
+   "v": "38,267.23",
+   "d": "+3.80%｜外資賣超 96.22 億元"
+  }
+ ],
+ "judgments": [
+  {
+   "id": "j1",
+   "status": "up",
+   "short": "急彈只調回目標",
+   "title": "美股急彈是部位回補、不是利率鬆動：反彈繼續用來調回目標權重，不追滿",
+   "action": "股票高於目標者，趁急彈降回目標。現金充足者，標普週五三巫日收盤守住 7,000 點才進第二筆。收盤站上 7,245 點也照計畫分批，不一次追滿。跌破 7,000 點暫停加碼。輝達不攤平。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N8",
+      "text": "標普漲 3.19% 收 7,196.60、費半飆 8.65%，CNBC 交易員稱是超賣區的恐慌性買進。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-18/overview"
+     },
+     {
+      "ref": "N101",
+      "text": "週五三巫日逾 9 兆美元到期，交易商負 gamma 創 2010 年來最深。",
+      "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-2:t1",
+      "text": "Caron 把標普重心定在 7,100 點、風險轉為對稱，這是再平衡訊號，不是追高時點。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000808044836",
+      "show": "Bloomberg Surveillance"
+     },
+     {
+      "ref": "P:profg-1:t4",
+      "text": "Foley：必需消費與銀行都不便宜，2027 年輪動沒有明顯去處。",
+      "url": "https://podcasts.apple.com/us/podcast/id1744631325?i=1000808006688",
+      "show": "Prof G Markets"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C1",
+      "text": "SOXQ 今年單日漲逾 5% 已 17 次，單日大漲不代表底部確立。",
+      "note": "五圖資料停在 12/16；12-17 費半再漲 8.65%，SOXQ 是否收回 75.45 並守三天仍待確認。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-17/01-soxq-17-days-up-5pct-in-2026.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "status": "div",
+   "short": "長端逼5%不拉長",
+   "title": "股市大漲當天債市被賣、10 年期逼近 5%：長端高點已過是少數派，存續期間續守中短天期",
+   "action": "新資金放 2–5 年。長債第一批續抱，不加第二批。10 年期收盤升破 5.00%，長債第一批減半。跌回 4.90% 以下不追。第二批等 1/27 會議與下週核心 PCE 後再談。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N3",
+      "text": "10 年期收 4.971%、盤後 4.983%；1/27 升息機率升到 88.2%。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-18/overview"
+     },
+     {
+      "ref": "N51",
+      "text": "古爾斯比：AI 帶動需求過熱型通膨，比能源衝擊更危險。",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "PX3",
+      "text": "背離：Shalett 與 Caron 認為 10 年期高點已過，Tropin 說期限溢價定價錯了。",
+      "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-18"
+     },
+     {
+      "ref": "P:gsx-1:t1",
+      "text": "十年期對一兩年期只有約 60 個基點的期限溢價，赤字風險沒被定價。",
+      "url": "https://podcasts.apple.com/us/podcast/id948913991?i=1000807968198",
+      "show": "Exchanges at Goldman Sachs"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C3",
+      "text": "前段趨平主因是 10 年期跌最多；債券部位以 2 至 5 年為主。",
+      "note": "五圖資料停在 12/9；之後 10 年期已回升到 4.983%，曲線前段趨平的前提正在改變。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-17/03-curve-flattens-at-front-steepens-at-long-end.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "status": "div",
+   "short": "記憶體留核心落袋",
+   "title": "美光數字全面過關、盤後仍跌約 8%：循環沒見頂但現貨先鬆，記憶體核心續抱、超出目標的部分落袋",
+   "action": "美光財報兩條續抱條件過關（營收、庫藏股），核心部位續抱在目標權重。超出目標的獲利部位分批落袋。美光收盤跌破 792.51 美元，或南亞科跌破 317.5 元，模組與利基型再減一級。合約價轉跌才動核心。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N2",
+      "text": "美光營收 636 億美元、年增 366%，公司稱 DRAM 吃緊延續到 2028 年。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-18/overview"
+     },
+     {
+      "ref": "N87",
+      "text": "伺服器 DDR5 模組現貨價自高點跌約 38%，合約價仍居高。",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high"
+     },
+     {
+      "ref": "N59",
+      "text": "阿里、騰訊、字節傳縮減長約，中國 DRAM 現貨價跌約三成。",
+      "url": "https://wallstreetcn.com/articles/3788370"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:macrovoices-1:t1",
+      "text": "背離：Alden 認為 2027 年資本支出與半導體獲利仍高於 2026 年。",
+      "url": "https://podcasts.apple.com/us/podcast/id1079172742?i=1000808068222",
+      "show": "MacroVoices"
+     },
+     {
+      "ref": "P:oddlots-1:t4",
+      "text": "硬體終究會折舊，東南亞晶片回流已讓 GPU 價格鬆動。",
+      "url": "https://podcasts.apple.com/us/podcast/id1056200096?i=1000808004200",
+      "show": "Odd Lots"
+     }
+    ],
+    "chart": []
+   }
+  },
+  {
+   "id": "j4",
+   "status": "div",
+   "short": "內資行情不擴大",
+   "title": "台股站回 38,000 點，但外資賣、融資增：這是利率緊、信用鬆下的內資行情，試單不擴大",
+   "action": "三分之一試單續留，以台積電為主。第二批條件：外資連兩日現貨買超，且加權收盤守住 38,000 點。加權收盤跌破 36,866 點，降回目標以下。記憶體與光通訊不追價。融資客戶先查維持率。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N10",
+      "text": "加權漲 1,400.71 點收 38,267.23，外資賣超 96.22 億元、投信買超 195.12 億元。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-18/overview"
+     },
+     {
+      "ref": "N5",
+      "text": "央行升息半碼至 2.125%、房貸成數放寬；楊金龍說升息未必止住新台幣貶值，新台幣收 33.12。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-18/overview"
+     }
+    ],
+    "podcast": [],
+    "chart": [
+     {
+      "ref": "C2",
+      "text": "背離：11/20 以來加權 +2.3%，仍落後韓日的 3.5%、2.8%。",
+      "note": "五圖資料停在 12/16；12-17 加權再漲 3.80% 收 38,267.23，已連兩日收在 36,866 點之上，台積電收 2,090 元，五圖的回補條件還差一天。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-17/02-taiex-up-2pct-kospi-0-6pct-nikkei-lower.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j5",
+   "status": "down",
+   "short": "利差止寬不放寬",
+   "title": "高收益利差只回落 2bp，AI 融資卻持續變貴：信用部位不因單日回落放寬",
+   "action": "高收益維持 BB 以上、短天期，不加碼。AI 資料中心與 neocloud 發債人不新增。高收益 OAS 連三個資料點回落、且跌破 3.80%，才恢復 BB 新資金。升破 4.00%，高收益再減一級。投資級新資金續放 2 年內公債。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N6",
+      "text": "高收益 OAS 降至 3.89%，連三點創高後首度回落 2bp。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-18/overview"
+     },
+     {
+      "ref": "N112",
+      "text": "A 級資料中心 ABS 利差升至 257bp，TeraWulf 債息達 10.25%。",
+      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "PX1",
+      "text": "背離：Foley 認為壓力止於 neocloud，Aronov 說部分超大型雲端業者 CDS 已擴至 400 基點以上。",
+      "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-18"
+     },
+     {
+      "ref": "P:twentyvc-1:t2",
+      "text": "CoreWeave 無擔保債約 15%，有超大規模業者作保才降到 7%–8%。",
+      "url": "https://podcasts.apple.com/us/podcast/id958230465?i=1000807991514",
+      "show": "20VC"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C4",
+      "text": "XLF 之後五天連跌 6.3%，比標普的 5.0% 深，壓力外溢到大型金融股。",
+      "note": "五圖資料停在 12/16；12-16 高收益 OAS 已回落到 3.89%，金融股是否止跌要看 XLF 收回 54.67 美元。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-17/04-xlf-gave-up-its-outperformance-in-one-week.png"
+     }
+    ]
+   }
+  }
+ ],
+ "watch": [
+  {
+   "when": "台北 12/18 13:30 收盤後",
+   "what": "加權是否守住 38,000 點；外資是否轉為買超；融資是否轉減；南亞科是否收在 317.5 元之上。"
+  },
+  {
+   "when": "台北 12/18 中午",
+   "what": "日銀是否升到 1.5%、是否釋出 2027 年續升訊號；USD/JPY 是否跌回 160 以下，或升破 163.97。"
+  },
+  {
+   "when": "台北 12/19 05:00",
+   "what": "標普 500 三巫日是否收在 7,000 點之上、是否站上 7,245；10 年期是否升破 5.00%；美光是否收在 792.51 美元之上；1/27 升息機率是否升破 90%。"
+  },
+  {
+   "when": "台北 12/19 清晨",
+   "what": "FRED 12-17 高收益 OAS 是否低於 3.89%；CME 12-17 結算 WTI 1 月是否高於 80 美元。"
+  }
+ ],
+ "review": [
+  {
+   "q": "央行是否升息半碼至 2.125%；加權是否收高於 36,866.52；外資是否連第二天買超；融資是否轉減。",
+   "verdict": "應驗",
+   "note": "主問兩項是：央行升至 2.125%、加權收 38,267.23；籌碼兩項否：外資賣超 96.22 億元、融資增 48.79 億元。"
+  },
+  {
+   "q": "標普 500 12-17 是否收高於 6,974.08；FRED 12-16 高收益 OAS 是否高於 3.91%；美光營收是否高於 619.5 億美元、是否給 2027–2028 年報價見頂指引、是否宣布大規模庫藏股。",
+   "verdict": "應驗",
+   "note": "標普收 7,196.60、美光營收 636 億美元、庫藏股擴大 360 億美元都是；OAS 回落 3.89%、沒有見頂指引兩項否，都是風險沒發生。"
+  },
+  {
+   "q": "ECB 與英國央行是否都升息；決議後歐元與英鎊是否止跌。",
+   "verdict": "落空",
+   "note": "ECB 升至 2.75%，英國央行 5 比 4 維持 4%；歐元 1.0728、英鎊 1.2792 小幅持穩。"
+  },
+  {
+   "q": "日銀是否升到 1.5%、是否釋出 2027 年續升訊號；USD/JPY 是否升破 163.97。",
+   "verdict": "未決",
+   "note": "日銀 12/18 中午才決議；USD/JPY 美東 12-17 晚間報 161.48，尚未升破 163.97。"
+  }
+ ],
+ "folded": [
+  "能源：伊朗一天攻擊至少 5 艘油輪，布蘭特對 WTI 價差擴到 7.84 美元；CME 12-16 結算 WTI 78.34。五圖則顯示 10/30 以來 WTI 現貨跌 28%。避險部位續抱，不追急漲。",
+  "黃金：現貨回升到 3,691.01，GLD 持倉卻再減 3.775 噸。戰略比重不動，不因單日反彈加碼。",
+  "歐洲：ECB 升至 2.75%，英國央行延後到 2 月。歐元與英鎊債鎖定短中天期，不拉長。",
+  "政策：國防授權法眾院三度失敗、未納入 MATCH 法案；中國稱吉隆坡安排延期但沒給期限。先記一筆，不動部位。"
+ ],
+ "sources": {
+  "news": {
+   "date": "2026-12-18",
+   "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-18/overview"
+  },
+  "podcast": {
+   "date": "2026-12-18",
+   "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-18"
+  },
+  "chart": {
+   "date": "2026-12-17",
+   "url": "https://gundamnboy.github.io/chart-of-the-day/"
+  }
+ },
+ "about": {
+  "run": "排程輪次：prepare.py 取數（exit 0，276 則素材），讀完 digest.md，寫 5 個判斷，前一期 4 條 watch 逐條對答案，check.py 後補連結、重建索引。約 15 分鐘。",
+  "gaps": [
+   "五圖用 12-17 那一期（11:45 才發布當天版），資料停在 12/16 以前；四則五圖證據都已加 note。",
+   "日銀 12/18 決議在本期發刊時還沒公布，前一期第 4 條 watch 記未決。",
+   "新聞站 WSJ、NYT、IBD、Politico、Mint 本期仍未讀到；外資台指期淨空單與彭博美元指數本期沒有取得，j4 的期貨條件因此拿掉。",
+   "油價口徑：CME 12-16 官方結算 WTI 78.34，CNBC 報 12-17 收 81.51，兩者不是同一天也不是同一口徑。",
+   "前一期第 1 條 watch 兩是兩否，依主問（央行、指數）判應驗；第 2 條的兩個否是風險沒發生。",
+   "j3、j4 沒有五圖或 Podcast 證據：五圖本期沒有記憶體圖，Podcast 本期沒談台股。"
+  ]
+ }
+}
