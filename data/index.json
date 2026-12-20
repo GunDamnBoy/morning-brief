@@ -1,9 +1,44 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-19T09:10:26+08:00",
- "updatedLabel": "12/19 09:10",
- "count": 19,
+ "updated": "2026-12-20T09:09:43+08:00",
+ "updatedLabel": "12/20 09:09",
+ "count": 20,
  "days": [
+  {
+   "date": "2026-12-20",
+   "weekday": "日",
+   "file": "data/2026-12-20.json",
+   "headline": "海運風險定價偏低、反彈仍屬戰術：能源續抱，回補分批，長債不拉長",
+   "thermo": 20,
+   "judgments": [
+    {
+     "short": "反彈戰術不追滿",
+     "status": "div"
+    },
+    {
+     "short": "升息未完守中短",
+     "status": "up"
+    },
+    {
+     "short": "油價溢價偏低續抱",
+     "status": "new"
+    },
+    {
+     "short": "台股第二批更挑股",
+     "status": "down"
+    },
+    {
+     "short": "股債衰退定價差三倍",
+     "status": "div"
+    }
+   ],
+   "status": {
+    "div": 2,
+    "up": 1,
+    "new": 1,
+    "down": 1
+   }
+  },
   {
    "date": "2026-12-19",
    "weekday": "六",
