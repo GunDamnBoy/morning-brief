@@ -1,9 +1,42 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-20T09:09:43+08:00",
- "updatedLabel": "12/20 09:09",
- "count": 20,
+ "updated": "2026-12-21T09:10:05+08:00",
+ "updatedLabel": "12/21 09:10",
+ "count": 21,
  "days": [
+  {
+   "date": "2026-12-21",
+   "weekday": "一",
+   "file": "data/2026-12-21.json",
+   "headline": "短週反彈不追、通膨擴散守中短：AI 分化在融資端，偏向現金流龍頭",
+   "thermo": 20,
+   "judgments": [
+    {
+     "short": "短週不追 7,377",
+     "status": "up"
+    },
+    {
+     "short": "通膨擴散守中短",
+     "status": "up"
+    },
+    {
+     "short": "油價溢價在海上",
+     "status": "down"
+    },
+    {
+     "short": "台股等期貨回補",
+     "status": "up"
+    },
+    {
+     "short": "AI 分化在融資端",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "up": 4,
+    "down": 1
+   }
+  },
   {
    "date": "2026-12-20",
    "weekday": "日",

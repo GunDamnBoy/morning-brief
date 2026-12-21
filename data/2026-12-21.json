@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-21",
+ "weekday": "一",
+ "built": "2026-12-21T09:09:53+08:00",
+ "headline": "短週反彈不追、通膨擴散守中短：AI 分化在融資端，偏向現金流龍頭",
+ "thermo": {
+  "v": 20,
+  "prev": 20,
+  "why": "持平在 20。週末唯一的新數字是週日晚盤：標普期貨 +0.12%、布蘭特守住 90，方向與前一期相同，但幅度太小。沒上調，是因為巴斯拉一週三起遇襲、國防授權法卡關、核心 PCE 預估仍在 3.3% 到 3.4%。沒下調，是因為期貨沒有跳空、晶片三法過參院、外資上週轉買。"
+ },
+ "snap": [
+  {
+   "k": "標普 500 期貨",
+   "v": "7,380.75",
+   "d": "+0.12%｜現貨 7,301.33、200 日線 7,377"
+  },
+  {
+   "k": "美 10 年期",
+   "v": "4.985%",
+   "d": "週末無新資料點｜1/27 升息機率 88.2%"
+  },
+  {
+   "k": "布蘭特 2 月",
+   "v": "90.39",
+   "d": "+0.37｜守住 90，WTI 2 月 80.98"
+  },
+  {
+   "k": "COMEX 金 2 月",
+   "v": "3,679.0",
+   "d": "+1.1｜仍在 3,700 之下"
+  },
+  {
+   "k": "美高收益 OAS",
+   "v": "3.71%",
+   "d": "FRED 12-17｜12-18 點美東 12-21 發布"
+  }
+ ],
+ "judgments": [
+  {
+   "id": "j1",
+   "status": "up",
+   "short": "短週不追 7,377",
+   "title": "期貨貼近 200 日線、推力來自技術性買盤：短週反彈不追，回補照分批",
+   "action": "偏低配者照目標權重分批回補。標普現貨收盤站上 7,377 不追滿，超出目標的部分減碼。現貨跌破 7,245 暫停加碼。三個半交易日內不大幅調倉，12/23 PCE 公布前不新增槓桿部位。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N1",
+      "text": "標普期貨 7,380.75、+0.12%；Hartnett 的 11 項指標只有廣度一項達標。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-21/overview"
+     },
+     {
+      "ref": "N31",
+      "text": "那指擇時者三天把建議持股拉高 39 個百分點，反彈燃料已消耗不少。",
+      "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4"
+     },
+     {
+      "ref": "N28",
+      "text": "Anthropic 納入那指的約 187 億美元被動買盤同週到位，流動性變薄會放大衝擊。",
+      "url": "https://wallstreetcn.com/articles/3788523"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:tip-1:t5",
+      "text": "好公司不等於好報酬：本益比從 30 倍收斂，基本情境年化只有約 8%。",
+      "url": "https://podcasts.apple.com/us/podcast/id928933489?i=1000808455936",
+      "show": "We Study Billionaires (TIP)"
+     }
+    ],
+    "chart": []
+   }
+  },
+  {
+   "id": "j2",
+   "status": "up",
+   "short": "通膨擴散守中短",
+   "title": "記憶體漲價擴散到物價、Fed 官員表態續升：存續期間續守中短天期，不押明年初降息",
+   "action": "新資金放 2–5 年。長債第一批續抱，不加第二批。10 年期收盤升破 5.00%，長債第一批減半。12/23 核心 PCE 高於 3.3% 或 1/27 升息機率破 90%，到 1/27 會議後都不拉長。PCE 低於 3.3% 且 10 年期回到 4.80% 以下，才評估第二批。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N4",
+      "text": "高盛指美國 11 月半導體 PPI 年增 46%；Goolsbee 稱 AI 推高通膨就續升息。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-21/overview"
+     },
+     {
+      "ref": "N55",
+      "text": "1/27 升息機率 88.2%，一週內 3/17 兩碼機率升約 10 個百分點。",
+      "url": "https://www.investing.com/central-banks/fed-rate-monitor"
+     },
+     {
+      "ref": "N51",
+      "text": "背離：Columbia Threadneedle 估 10 年期在 5% 上下各 20 個基點，Misra 偏好持有美債。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake"
+     }
+    ],
+    "podcast": [],
+    "chart": []
+   }
+  },
+  {
+   "id": "j3",
+   "status": "down",
+   "short": "油價溢價在海上",
+   "title": "巴斯拉一週三起遇襲、布蘭特只守 90：溢價留在海運原油，能源續抱不加碼",
+   "action": "能源部位續抱在目標權重，不因布蘭特守 90 追加。通膨假設以布蘭特為準。中東單日 5 艘以上遇襲，補到目標上緣。CME 結算布蘭特收回 85 之下且襲擊降溫，減到目標下緣。航空、運輸等油價敏感部位不加碼。天然氣不做多。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N2",
+      "text": "布蘭特 2 月晚盤 90.39 美元，但成交只有 33 口，攻擊沒有轉成追價。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-21/overview"
+     },
+     {
+      "ref": "N88",
+      "text": "柴油零售一週跌 27.1 美分至 5.015 美元，終端油價在降溫。",
+      "url": "https://www.eia.gov/petroleum/gasdiesel/"
+     },
+     {
+      "ref": "N104",
+      "text": "川普拒絕「僅限防禦」對伊朗條文，衝突短期沒有政治退場機制。",
+      "url": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/"
+     }
+    ],
+    "podcast": [],
+    "chart": []
+   }
+  },
+  {
+   "id": "j4",
+   "status": "up",
+   "short": "台股等期貨回補",
+   "title": "外資現貨買 271 億、期貨淨空卻增至 104,631 口：台股仍是避險式回補，第二批等連三日守 38,000",
+   "action": "三分之一試單續留，以台積電為主。第二批條件：加權收盤連三日守住 38,000，且外資台指期淨空降到 104,631 口以下。第二批只放現金流穩健的一線科技大廠。記憶體股等月底合約價再看。加權收盤跌破 38,000 暫停加碼。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N46",
+      "text": "外資上週買超 271 億元，期貨淨空單卻由 96,653 口增至 104,631 口。",
+      "url": "https://news.cnyes.com/news/id/6699868"
+     },
+     {
+      "ref": "N47",
+      "text": "緯創 223.45 億元資本支出中，209.99 億元用於擴充 AI 產能。",
+      "url": "https://news.cnyes.com/news/id/6699826"
+     }
+    ],
+    "podcast": [],
+    "chart": [
+     {
+      "ref": "C1",
+      "text": "加權週漲 1,623 點，只收回前一週 4,149 點跌幅的 39%；記憶體沒有跟上。",
+      "note": "新聞站口徑為反彈 1,622 點，差 1 點屬取數口徑不同。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-20/01-taiex-week-up-1623-recovers-39pct.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j5",
+   "status": "up",
+   "short": "AI 分化在融資端",
+   "title": "需求仍熱、融資在收緊：AI 鏈偏向自有現金流龍頭，高槓桿資料中心與低評等高收益債降曝險",
+   "action": "AI 配置偏向自有現金流支應資本支出的大型雲端與上游龍頭。高槓桿資料中心開發商與相關高收益債不新增，反彈時減碼。高收益維持 BB 以上、短天期。FRED 12-18 高收益 OAS 低於 3.71%，才恢復 BB 新資金、分兩批；升破 3.91% 就降低高收益比重。評估 AI 受惠股時，先扣掉客戶預付款再算自由現金流。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N11",
+      "text": "Nscale 停工攸關 450 億美元租約，OpenAI 擴大借款額度遭部分銀行抗拒。",
+      "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-21/overview"
+     },
+     {
+      "ref": "N77",
+      "text": "需求端仍熱：閉源模型 Token 均價由 1.92 升至 2.59 美元、漲約 35%。",
+      "url": "https://wallstreetcn.com/articles/3788541"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:tip-1:t3",
+      "text": "Trane 約 39 億美元自由現金流中約 8 億是預付款，是向未來借的錢。",
+      "url": "https://podcasts.apple.com/us/podcast/id928933489?i=1000808455936",
+      "show": "We Study Billionaires (TIP)"
+     },
+     {
+      "ref": "P:tip-1:t4",
+      "text": "冷水機組產能自 2023 年翻了四倍，支出放緩會讓利潤率反向壓縮。",
+      "url": "https://podcasts.apple.com/us/podcast/id928933489?i=1000808455936",
+      "show": "We Study Billionaires (TIP)"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C5",
+      "text": "高收益 OAS 先升到 3.91% 創今年新高，再收窄到 3.71%，週線只窄 5 基點。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-20/05-hy-oas-2026-high-then-20bp-tighter.png"
+     }
+    ]
+   }
+  }
+ ],
+ "watch": [
+  {
+   "when": "台北 12/21 13:30–15:00",
+   "what": "加權是否連三日守住 38,000 點；外資是否續買超；外資台指期淨空是否降到 104,631 口以下。"
+  },
+  {
+   "when": "台北 12/22 05:00",
+   "what": "標普 500 現貨是否收在 7,377 之上；那指 100 是否收漲；10 年期是否升破 5.00%；眾院是否以三分之二通過晶片出口管制包裹。"
+  },
+  {
+   "when": "台北 12/22 05:00–13:55",
+   "what": "FRED 12-18 高收益 OAS 是否低於 3.71%；CME 12-21 結算布蘭特 2 月是否守在 90 之上、COMEX 金是否回到 3,700 之上。"
+  },
+  {
+   "when": "台北 12/23 21:30",
+   "what": "11 月核心 PCE 年增是否高於 3.3%；1/27 升息機率是否升破 90%。"
+  }
+ ],
+ "review": [
+  {
+   "q": "標普期貨週日晚盤開盤漲跌是否超過 ±0.5%；週末是否再傳中東單日 5 艘以上遇襲、或北約黑海水域商船遇襲；參院是否以無異議同意通過任一晶片法案。",
+   "verdict": "應驗",
+   "note": "三子項為否、否、是：標普期貨 +0.12%，巴斯拉單日只涉兩艘，參院無異議通過晶片三法；期貨平靜的基本情境成立。"
+  },
+  {
+   "q": "加權是否連三日守住 38,000 點；外資是否連第二天現貨買超；台指期淨空是否降回 10 萬口以下。",
+   "verdict": "未決",
+   "note": "節點在 12/21 收盤，本輪開跑時尚未開盤；12-18 淨空已是 104,631 口。"
+  },
+  {
+   "q": "標普 500 是否守住 7,245；10 年期是否升破 5.00%；FRED 12-18 高收益 OAS 是否續低於 3.71%；CME 12-21 布蘭特 2 月是否守在 90 之上。",
+   "verdict": "未決",
+   "note": "節點在 12/22；期貨 7,380.75、10 年期 4.985%、布蘭特晚盤 90.39 都只是盤中報價。"
+  },
+  {
+   "q": "11 月核心 PCE 年增是否高於預估 3.3%；1/27 升息機率是否升破 90%。",
+   "verdict": "未決",
+   "note": "12/23 才公布；彭博經濟研究預估已是 3.4%，高於鉅亨整理的 3.3%。"
+  }
+ ],
+ "folded": [
+  "黃金：COMEX 金 2 月 3,679.0 仍在 3,700 之下，GLD 連九天一漲一跌。走低費用 ETF，定期定額照做，不在反彈日加碼。",
+  "美元：今年漲的 4.52% 有 3.46% 出在第四季，同季那指跌 12.2%。美元部位維持現有比重。",
+  "陸股：FXI 12/16 收 30.23 創今年新低，A 股低點在 11/18，兩邊不同步。衛星比重不動，站回 31.78 再分批。",
+  "國防授權法：56:42 遭擋，軍工新訂單時程往明年遞延，方向不變，不動部位。"
+ ],
+ "sources": {
+  "news": {
+   "date": "2026-12-21",
+   "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-21/overview"
+  },
+  "podcast": {
+   "date": "2026-12-21",
+   "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-21"
+  },
+  "chart": {
+   "date": "2026-12-20",
+   "url": "https://gundamnboy.github.io/chart-of-the-day/"
+  }
+ },
+ "about": {
+  "run": "排程輪次：prepare.py 取數（exit 0，128 則素材），讀完 digest.md，寫 5 個判斷，前一期 4 條 watch 逐條對答案，check.py 後補連結、重建索引。約 15 分鐘。",
+  "gaps": [
+   "五圖用 12-20 那一期（當天版 11:45 才發布），資料停在 12/18。",
+   "Podcast 本期只有 TIP 一集（特靈科技），與利率、能源、台股無直接關聯；j2、j3、j4 沒有 Podcast 證據。",
+   "j2、j3 沒有五圖證據：五圖本期沒有利率與能源圖。",
+   "週末沒有新的現貨收盤、殖利率收盤與 FRED 利差資料點；新聞站 WSJ、NYT、IBD、Politico、Mint 仍讀不到，生技健護只有 1 則。",
+   "前一期第 1 條 watch 是三個子項，未寫押注方向；本期以「期貨平靜」的基本情境判應驗。"
+  ]
+ }
+}
