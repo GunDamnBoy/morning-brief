@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-22",
+ "weekday": "二",
+ "built": "2026-12-22T09:09:06+08:00",
+ "headline": "台股回補差一項、美債破 5% 先減長債：短週分批做，不追 7,377",
+ "thermo": {
+  "v": 26,
+  "prev": 20,
+  "why": "從 20 升到 26，因為資金面有了收盤數字：外資買超台股 505.59 億元，高收益利差收窄到 3.65%。只升 6 點，是因為 10 年期回到 5.018%，標普仍在 200 日線之下。費半轉跌、成交量偏低，週三 PCE 若偏高，這段回升可能歸零。"
+ },
+ "snap": [
+  {
+   "k": "標普 500",
+   "v": "7,349.16",
+   "d": "+0.66%｜連四漲，200 日線約 7,377"
+  },
+  {
+   "k": "美 10 年期",
+   "v": "5.018%",
+   "d": "盤後報價｜1/27 升息機率 85.8%，前值 88.2%"
+  },
+  {
+   "k": "加權指數",
+   "v": "39,520.69",
+   "d": "+2.82%｜外資買超 505.59 億元"
+  },
+  {
+   "k": "布蘭特 2 月",
+   "v": "90.60",
+   "d": "+0.64%｜媒體報價，CME 結算 13:55 公布"
+  },
+  {
+   "k": "美高收益 OAS",
+   "v": "3.65%",
+   "d": "FRED 12-18｜前值 3.71%"
+  }
+ ],
+ "judgments": [
+  {
+   "id": "j1",
+   "status": "up",
+   "short": "台股回補差一項",
+   "title": "加權連三日守住 38,000、外資買超擴大到 505 億：回補方向確立，第二批只差期貨淨空這一項",
+   "action": "三分之一試單續留，以台積電為主。12/22 加權守住 39,000 且外資台指期淨空低於 104,631 口，就進第二批。淨空數字仍取不到時，改看外資連三買且新台幣收在 33.032 之下，兩項都成立先進半批。漲停的網通、資安、機器人不追。純 DRAM 股反彈時減碼。加權收盤跌破 38,000 暫停加碼。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N37",
+      "text": "外資買超 505.59 億元，較 12-18 的 207.71 億元擴大逾一倍。",
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261221&type=day&response=json"
+     },
+     {
+      "ref": "N38",
+      "text": "融資張數減少約 9,303 張、融券增加 4,992 張，散戶沒有明顯追價。",
+      "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261221&selectType=MS&response=json"
+     },
+     {
+      "ref": "N40",
+      "text": "DDR5 現貨近一個月跌 14%、已低於合約價；11 月合約價只漲 2%。",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=fac88946-b75e-4ff8-a7d3-28c82beae7fb"
+     }
+    ],
+    "podcast": [],
+    "chart": [
+     {
+      "ref": "C2",
+      "text": "上週反彈集中在儲存與測試設備，南亞科 −4.6%，記憶體沒有跟上。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-21/02-seagate-20pct-advantest-15pct-nanya-down-week.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "status": "div",
+   "short": "長債先減半",
+   "title": "10 年期回到 5% 之上、停損條件觸發：期貨押 3 月前升兩碼，花旗說 1 月後就停，PCE 前先站在期貨這邊",
+   "action": "長債第一批減半，資金轉到 2–5 年期公債。核心 PCE 高於 3.3%，到 1/27 會議前都不拉長。10 年期收盤升破 5.08%，剩下的一半也出場。核心 PCE 不高於 3.3% 且 10 年期回到 4.80% 以下，才買回，優先選 5–7 年期，避開 30 年期。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N53",
+      "text": "1/27 升息機率降到 85.8%，3/17 累計兩碼機率卻由前週 55.7% 升到 62.4%。",
+      "url": "https://www.investing.com/central-banks/fed-rate-monitor"
+     },
+     {
+      "ref": "N48",
+      "text": "10 年期 5.018%、2 年期 4.86%；Williams 稱 AI 資本支出是更持久的需求衝擊。",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+     },
+     {
+      "ref": "N49",
+      "text": "反方：10 年期若降 0.5 個百分點，總報酬約 8.5%；經理人偏好 5 至 7 年期。",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t1",
+      "text": "背離：花旗 Clark 認為 1 月升息後，3 月可能暫停，少於市場定價的兩次。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000808684365",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C5",
+      "text": "兩天升 15 基點，損益平衡只升 6 基點，推力主要是實質利率。",
+      "note": "五圖資料停在 12/17 的 4.99%；新聞站 12/21 盤後報價已到 5.018%。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-21/05-ust10y-up-15bp-in-two-days-breakeven-6bp.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "status": "up",
+   "short": "美股等 7,377",
+   "title": "標普連四漲仍沒過 200 日線、量能低兩成、半導體先轉弱：反彈還沒確認，回補照分批、不追價",
+   "action": "偏低配者照目標權重分批回補。12/23 PCE 公布前不加槓桿。標普收盤站上 7,377 且費半同步收漲，才進下一批，超出目標的部分減碼。標普收盤跌破 7,245 暫停加碼。新增部位優先選獲利穩定的品質股，不買剛納入指數的新股。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N28",
+      "text": "標普成分股成交量比 30 日均量低約 20%，費半四個交易日來首跌。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates"
+     },
+     {
+      "ref": "N31",
+      "text": "Anthropic 納入那指 100 首日跌 4.2%，盤中一度跌近 12%。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak"
+     },
+     {
+      "ref": "N35",
+      "text": "反方極端情境：Panmure Liberum 估標普自 2026 年高點跌約 35%，且是慢跌。",
+      "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:bloomberg-1:t5",
+      "text": "Sterner 認為品質因子正勝過動能，亮眼財報不再保證股價上漲。",
+      "url": "https://podcasts.apple.com/us/podcast/id296237493?i=1000808684365",
+      "show": "Bloomberg Surveillance"
+     }
+    ],
+    "chart": [
+     {
+      "ref": "C1",
+      "text": "那指三天漲 7.7%、近三年第四大，仍比 10/6 高點低 9.8%。",
+      "note": "資料停在 12/18；12/21 那斯達克綜合再漲 0.52%。",
+      "url": "https://gundamnboy.github.io/chart-of-the-day/",
+      "img": "https://gundamnboy.github.io/chart-of-the-day/charts/2026-12-21/01-nasdaq-3day-up-7-7pct-still-9-8pct-below-high.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j4",
+   "status": "up",
+   "short": "AI 債供給壓頂",
+   "title": "利差已收窄、AI 發債潮還在後面：高收益只進第一批 BB，AI 股偏向有現金流的公司",
+   "action": "高收益 OAS 已低於 3.71%，BB 短天期新資金進第一批。第二批等 PCE 公布後 OAS 仍在 3.65% 以下。OAS 升破 3.91% 就降低高收益比重。3–5 年期 AI 相關公司債先不買，等年初發行高峰過後再分批。靠外部借款擴張的 AI 公司不新增。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N116",
+      "text": "高收益 OAS 3.65%，一週收窄 15 個基點，但信用品質沒有同步改善。",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+     },
+     {
+      "ref": "N84",
+      "text": "大摩估 2027 年 AI 相關債務約 9,400 億美元，較 2026 年成長 40%。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher"
+     },
+     {
+      "ref": "N113",
+      "text": "小摩估資料中心與 GPU 專案融資由 430 億增至 2,250 億美元，GPU 債集中在 3 至 5 年期。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says"
+     },
+     {
+      "ref": "N92",
+      "text": "龍頭也有壓力：分析師估 Google 2027 年資本支出逾 3,050 億美元，自由現金流轉負。",
+      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "PX3",
+      "text": "融資收緊先打到靠外部資金擴張的新進者，供給緊俏利多已有算力的大型業者。",
+      "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-22"
+     },
+     {
+      "ref": "P:oddlots-1:t4",
+      "text": "Tooze 質疑 AI 競賽由高槓桿民間公司推進，融資結構才是主要風險。",
+      "url": "https://podcasts.apple.com/us/podcast/id1056200096?i=1000808642555",
+      "show": "Odd Lots"
+     }
+    ],
+    "chart": []
+   }
+  },
+  {
+   "id": "j5",
+   "status": "new",
+   "short": "輝達折價留著",
+   "title": "眾院 331:0 把晶片管制變成法律：輝達便宜是政策折價，明年國會換手後只會更難消",
+   "action": "單一持股過度集中在輝達者，趁反彈降到自訂上限，換成半導體 ETF。未持有者等兩件事：川普簽署，以及商務部公布執行細則。兩件都落地且中國營收影響可估，才分批買。美系設備股先查中國營收占比，占比高的不新增。",
+   "evidence": {
+    "news": [
+     {
+      "ref": "N130",
+      "text": "眾院 331 票贊成、0 票反對；舒默稱這是對輝達多項行動的第一步。",
+      "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/"
+     },
+     {
+      "ref": "N82",
+      "text": "輝達股價自 10 月高點跌逾 40%，上週反彈 11%。",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+     },
+     {
+      "ref": "N104",
+      "text": "新加坡派法定調查員，擴大調查 Megaspeed 等公司轉運輝達晶片。",
+      "url": "https://www.washingtonpost.com/world/2026/12/21/singapore-appoints-inspector-megaspeed-investigation-widens/"
+     }
+    ],
+    "podcast": [
+     {
+      "ref": "P:profg-1:t2",
+      "text": "輝達最近一季成長 100%、預估本益比約 8 倍，折價來自政治與法律風險。",
+      "url": "https://podcasts.apple.com/us/podcast/id1744631325?i=1000808645086",
+      "show": "Prof G Markets"
+     },
+     {
+      "ref": "P:profg-1:t1",
+      "text": "黃仁勳復職後的 30% 漲幅最終全部吐回，醜聞反彈可能再反轉。",
+      "url": "https://podcasts.apple.com/us/podcast/id1744631325?i=1000808645086",
+      "show": "Prof G Markets"
+     }
+    ],
+    "chart": []
+   }
+  }
+ ],
+ "watch": [
+  {
+   "when": "台北 12/22 13:30–15:00",
+   "what": "加權是否守住 39,000；外資是否連三日買超；外資台指期淨空是否低於 104,631 口。本刊押前兩項為是。"
+  },
+  {
+   "when": "台北 12/23 05:00",
+   "what": "標普 500 是否收在 7,377 之上；費半是否收漲；10 年期是否仍在 5.00% 之上。本刊押標普還站不上、10 年期仍在 5% 之上。"
+  },
+  {
+   "when": "台北 12/22 13:55–12/23 08:30",
+   "what": "CME 12-21 結算布蘭特 2 月是否高於 90；FRED 下一個高收益 OAS 資料點是否低於 3.65%；艾森柯特會川普後是否宣布新軍事行動。本刊押布蘭特守住 90。"
+  },
+  {
+   "when": "台北 12/23 21:30",
+   "what": "11 月核心 PCE 年增是否高於 3.3%；1/27 升息機率是否升破 90%。12/24 才對得到答案。"
+  }
+ ],
+ "review": [
+  {
+   "q": "加權是否連三日守住 38,000 點；外資是否續買超；外資台指期淨空是否降到 104,631 口以下。",
+   "verdict": "應驗",
+   "note": "加權 12-17、12-18、12-21 收 38,267、38,437、39,520，連三日守住；外資再買 505.59 億元。期貨淨空未取得，該子項未決。"
+  },
+  {
+   "q": "標普 500 現貨是否收在 7,377 之上；那指 100 是否收漲；10 年期是否升破 5.00%；眾院是否以三分之二通過晶片出口管制包裹。",
+   "verdict": "落空",
+   "note": "主問標普收 7,349.16，沒站上 7,377。其餘三項為是：那指 100 +0.26%、10 年期 5.018%、眾院 331:0 通過。"
+  },
+  {
+   "q": "FRED 12-18 高收益 OAS 是否低於 3.71%；CME 12-21 結算布蘭特 2 月是否守在 90 之上、COMEX 金是否回到 3,700 之上。",
+   "verdict": "未決",
+   "note": "高收益 OAS 3.65%，低於 3.71%，該項成立。CME 結算 13:55 才公布；媒體報布蘭特 90.60，COMEX 金盤中 3,638.9。"
+  },
+  {
+   "q": "11 月核心 PCE 年增是否高於 3.3%；1/27 升息機率是否升破 90%。",
+   "verdict": "未決",
+   "note": "PCE 12/23 才公布；1/27 升息機率目前 85.8%，沒有升破 90%。"
+  }
+ ],
+ "folded": [
+  "原油：荷莫茲傳兩艘油輪觸雷，布蘭特只到 90.60。布蘭特對 WTI 現貨價差一週由 17.15 縮到 5.60 美元。能源維持目標權重，不加碼；結算收回 85 之下才減。",
+  "黃金：COMEX 金 2 月 3,638.9，GLD 減持 1.424 噸。維持比重，站回 3,700 且持倉回升再加。",
+  "韓股：KOSPI 漲 2.72%，12 月前 20 天晶片出口年增 237.3%，但外資仍賣超 4,210 億韓元。維持低配，站回 5,518 再檢視。",
+  "美國財政：12 項撥款只過 2 項，伊朗戰費未過，舉債上限留給 1/3 上任的新國會。這是明年初美債供給的事件風險。"
+ ],
+ "sources": {
+  "news": {
+   "date": "2026-12-22",
+   "url": "https://gundamnboy.github.io/advisory-rewrite/#2026-12-22/overview"
+  },
+  "podcast": {
+   "date": "2026-12-22",
+   "url": "https://gundamnboy.github.io/podcast-knowledge-digest/#/2026-12-22"
+  },
+  "chart": {
+   "date": "2026-12-21",
+   "url": "https://gundamnboy.github.io/chart-of-the-day/"
+  }
+ },
+ "about": {
+  "run": "排程輪次：prepare.py 取數（exit 0，187 則素材），讀完 digest.md，寫 5 個判斷，前一期 4 條 watch 逐條對答案，check.py 後補連結、重建索引。約 3 分鐘。",
+  "gaps": [
+   "五圖用 12-21 那一期（當天版 11:45 才發布），行情資料停在 12/18，利率圖停在 12/17。",
+   "j1 沒有 Podcast 證據，j4、j5 沒有五圖證據：本期沒有對應素材。",
+   "外資台指期淨空 12-21 未取得，j1 第二批條件無法確認，另列替代條件。",
+   "CME 12-21 官方結算在 13:55 才公布；快照的布蘭特 90.60 是媒體報價。10 年期 5.018% 是 CNBC 盤後報價，本期以此認定升破 5.00%。",
+   "那指 100 在 12-21 的漲跌，新聞站兩處不同：收盤數字為 +0.26%，Anthropic 那張卡寫 −0.3%。本期採收盤數字。",
+   "新聞站把下一個 FRED 資料點寫成 12-19，但 12-19 是週六，本期改寫「下一個資料點」。",
+   "新聞站 WSJ、NYT、IBD、Politico、Mint 仍讀不到。",
+   "前一期 watch 沒寫押注方向；本期起每條可對答案的 watch 都寫明。前一期第 2 條以標普是否站上 7,377 為主問，判落空。"
+  ]
+ }
+}
