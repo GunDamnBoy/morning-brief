@@ -1,9 +1,44 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-22T09:09:06+08:00",
- "updatedLabel": "12/22 09:09",
- "count": 22,
+ "updated": "2026-12-23T09:09:18+08:00",
+ "updatedLabel": "12/23 09:09",
+ "count": 23,
  "days": [
+  {
+   "date": "2026-12-23",
+   "weekday": "三",
+   "file": "data/2026-12-23.json",
+   "headline": "晶片先降回上限、台股第二批喊停：PCE 前守中短債，避險靠能源不靠黃金",
+   "thermo": 22,
+   "judgments": [
+    {
+     "short": "晶片降回上限",
+     "status": "up"
+    },
+    {
+     "short": "台股第二批喊停",
+     "status": "down"
+    },
+    {
+     "short": "PCE 前守中短債",
+     "status": "div"
+    },
+    {
+     "short": "避險靠能源",
+     "status": "new"
+    },
+    {
+     "short": "利差窄先查 CCC",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "down": 1,
+    "div": 1,
+    "new": 1
+   }
+  },
   {
    "date": "2026-12-22",
    "weekday": "二",
