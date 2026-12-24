@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-23T09:09:18+08:00",
- "updatedLabel": "12/23 09:09",
- "count": 23,
+ "updated": "2026-12-24T09:08:55+08:00",
+ "updatedLabel": "12/24 09:08",
+ "count": 24,
  "days": [
+  {
+   "date": "2026-12-24",
+   "weekday": "四",
+   "file": "data/2026-12-24.json",
+   "headline": "美股反彈拿來減晶片，台股守住 37,000 才留試單，長債等 1 月會議後",
+   "thermo": 25,
+   "judgments": [
+    {
+     "short": "反彈減晶片",
+     "status": "up"
+    },
+    {
+     "short": "台股試單減半",
+     "status": "down"
+    },
+    {
+     "short": "長債等一月會議",
+     "status": "up"
+    },
+    {
+     "short": "能源只當保險",
+     "status": "down"
+    },
+    {
+     "short": "利差沒反映AI債",
+     "status": "div"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "down": 2,
+    "div": 1
+   }
+  },
   {
    "date": "2026-12-23",
    "weekday": "三",
