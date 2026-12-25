@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-24T09:08:55+08:00",
- "updatedLabel": "12/24 09:08",
- "count": 24,
+ "updated": "2026-12-25T09:09:10+08:00",
+ "updatedLabel": "12/25 09:09",
+ "count": 25,
  "days": [
+  {
+   "date": "2026-12-25",
+   "weekday": "五",
+   "file": "data/2026-12-25.json",
+   "headline": "標普站回均線但晶片沒跟上：連假先減晶片、留現金，12/28 看量再加碼",
+   "thermo": 29,
+   "judgments": [
+    {
+     "short": "漲勢離開晶片",
+     "status": "up"
+    },
+    {
+     "short": "台股試單續抱",
+     "status": "up"
+    },
+    {
+     "short": "長債不搶反彈",
+     "status": "up"
+    },
+    {
+     "short": "能源只當保險",
+     "status": "down"
+    },
+    {
+     "short": "利差掩蓋CCC",
+     "status": "div"
+    }
+   ],
+   "status": {
+    "up": 3,
+    "down": 1,
+    "div": 1
+   }
+  },
   {
    "date": "2026-12-24",
    "weekday": "四",
