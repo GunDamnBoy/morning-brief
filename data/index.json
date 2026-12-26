@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-25T09:09:10+08:00",
- "updatedLabel": "12/25 09:09",
- "count": 25,
+ "updated": "2026-12-26T09:08:57+08:00",
+ "updatedLabel": "12/26 09:08",
+ "count": 26,
  "days": [
+  {
+   "date": "2026-12-26",
+   "weekday": "六",
+   "file": "data/2026-12-26.json",
+   "headline": "反彈缺法人、記憶體長約鬆動：先減記憶體，股票等 12/28 的量再加碼",
+   "thermo": 29,
+   "judgments": [
+    {
+     "short": "記憶體先減碼",
+     "status": "up"
+    },
+    {
+     "short": "反彈缺法人",
+     "status": "up"
+    },
+    {
+     "short": "長債只當保險",
+     "status": "div"
+    },
+    {
+     "short": "日歐分批分散",
+     "status": "new"
+    },
+    {
+     "short": "AI債先查擔保",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "up": 3,
+    "div": 1,
+    "new": 1
+   }
+  },
   {
    "date": "2026-12-25",
    "weekday": "五",
