@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-26T09:08:57+08:00",
- "updatedLabel": "12/26 09:08",
- "count": 26,
+ "updated": "2026-12-27T09:09:00+08:00",
+ "updatedLabel": "12/27 09:09",
+ "count": 27,
  "days": [
+  {
+   "date": "2026-12-27",
+   "weekday": "日",
+   "file": "data/2026-12-27.json",
+   "headline": "明天復市先看量，不搶反彈：晶片續減、歐股先不買，新資金留在中短債",
+   "thermo": 29,
+   "judgments": [
+    {
+     "short": "晶片續減記憶體先",
+     "status": "up"
+    },
+    {
+     "short": "反彈等量再買",
+     "status": "div"
+    },
+    {
+     "short": "新錢買中短債",
+     "status": "up"
+    },
+    {
+     "short": "歐股先不買",
+     "status": "down"
+    },
+    {
+     "short": "信用債等新券",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "up": 3,
+    "div": 1,
+    "down": 1
+   }
+  },
   {
    "date": "2026-12-26",
    "weekday": "六",
