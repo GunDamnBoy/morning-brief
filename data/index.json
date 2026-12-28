@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-27T09:09:00+08:00",
- "updatedLabel": "12/27 09:09",
- "count": 27,
+ "updated": "2026-12-28T09:09:20+08:00",
+ "updatedLabel": "12/28 09:09",
+ "count": 28,
  "days": [
+  {
+   "date": "2026-12-28",
+   "weekday": "一",
+   "file": "data/2026-12-28.json",
+   "headline": "晶片法確定上路：先減中國營收高的設備股，股票不追，中短債等標售後再買",
+   "thermo": 29,
+   "judgments": [
+    {
+     "short": "中國曝險先減",
+     "status": "up"
+    },
+    {
+     "short": "反彈不追先避險",
+     "status": "div"
+    },
+    {
+     "short": "中短債等標售後",
+     "status": "div"
+    },
+    {
+     "short": "台股只留試單",
+     "status": "new"
+    },
+    {
+     "short": "AI 舉債挑發行人",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "up": 2,
+    "div": 2,
+    "new": 1
+   }
+  },
   {
    "date": "2026-12-27",
    "weekday": "日",
