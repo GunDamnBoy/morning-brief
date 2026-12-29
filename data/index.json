@@ -1,9 +1,42 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-28T09:09:20+08:00",
- "updatedLabel": "12/28 09:09",
- "count": 28,
+ "updated": "2026-12-29T09:09:13+08:00",
+ "updatedLabel": "12/29 09:09",
+ "count": 29,
  "days": [
+  {
+   "date": "2026-12-29",
+   "weekday": "二",
+   "file": "data/2026-12-29.json",
+   "headline": "指數守住但量太薄：跨年前先降中國晶片曝險，短債分批買，股票不追高",
+   "thermo": 29,
+   "judgments": [
+    {
+     "short": "中國曝險先減",
+     "status": "up"
+    },
+    {
+     "short": "股票先看現金流",
+     "status": "up"
+    },
+    {
+     "short": "短債分批進場",
+     "status": "up"
+    },
+    {
+     "short": "台股量縮不加碼",
+     "status": "up"
+    },
+    {
+     "short": "能源先收回獲利",
+     "status": "new"
+    }
+   ],
+   "status": {
+    "up": 4,
+    "new": 1
+   }
+  },
   {
    "date": "2026-12-28",
    "weekday": "一",
