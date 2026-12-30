@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>三庫合一晨報</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Schibsted+Grotesk:wght@500;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@900&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
 <style>
 /* KB 設計系統 v1（2026-12-01）；本站站色 青綠 #2ec4b6
    VOICE: 晨間交班單，結論先行，一句一件事
@@ -97,9 +97,14 @@ details li{margin-bottom:8px}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.snap{grid-template-columns:repeat(2,minmax(0,1fr))}.snap div:last-child{grid-column:span 2}.ev{grid-template-columns:minmax(0,1fr)}.ev>div{border-right:0;border-bottom:1.5px solid var(--line)}.ev>div:last-child{border-bottom:0}.split{grid-template-columns:minmax(0,1fr)}.nav{margin-left:0;width:100%}.nav select{flex:1}}
 @media(max-width:420px){.mx td.d{width:38px}.mx th{font-size:12px}}
 </style>
+<link rel="stylesheet" href="stage.css?v=1"><link rel="stylesheet" href="skin.css?v=1"><meta name="theme-color" content="#0c4a4e">
 </head>
 <body>
-<header class="band top">
+<!-- 2026-12-30 改版：首屏「海上日出」。stage.css、stage.js 是共用鏡頭，scene.js 是造型，skin.css 是下半頁外觀 -->
+<section class="s-stage" aria-label="今天的市場溫度"><div class="s-view k-hero" id="sview"><canvas role="img" aria-label="海上日出。太陽離海面的高度是今天的市場溫度，海上每一盞燈是一個判斷，燈下的光點是證據。"></canvas></div>
+<div class="s-steps" id="steps"><div class="s-step" data-k="hero"><div class="s-top"><span class="s-mark">三庫合一晨報</span><nav id="nav"></nav></div>
+<h2 class="s-h1" id="h1"><span>讀取中</span></h2><div class="s-ld"><p><span id="lead"></span><small id="date"></small></p><div class="s-big"><b class="s-n" id="big">—</b><span id="bigt">度，市場溫度</span></div></div></div></div></section>
+<header class="band top" id="full">
 <div class="wrap">
   <div class="mast">
     <div class="logo">三庫合一晨報</div>
@@ -225,5 +230,8 @@ async function load(date){
 })();
 }
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="stage.js?v=1"></script>
+<script src="scene.js?v=1"></script>
 </body>
 </html>
