@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-30T09:09:27+08:00",
- "updatedLabel": "12/30 09:09",
- "count": 30,
+ "updated": "2026-12-31T09:09:15+08:00",
+ "updatedLabel": "12/31 09:09",
+ "count": 31,
  "days": [
+  {
+   "date": "2026-12-31",
+   "weekday": "四",
+   "file": "data/2026-12-31.json",
+   "headline": "標普離均線更遠，台股漲卻沒有量：股票不加碼，趁利差還低先賣 CCC 債",
+   "thermo": 26,
+   "judgments": [
+    {
+     "short": "先賣 CCC 債",
+     "status": "new"
+    },
+    {
+     "short": "美股還沒到底",
+     "status": "up"
+    },
+    {
+     "short": "台股漲而無量",
+     "status": "up"
+    },
+    {
+     "short": "NAND 續減",
+     "status": "up"
+    },
+    {
+     "short": "長債還太早",
+     "status": "div"
+    }
+   ],
+   "status": {
+    "new": 1,
+    "up": 3,
+    "div": 1
+   }
+  },
   {
    "date": "2026-12-30",
    "weekday": "三",
