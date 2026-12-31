@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>三庫合一晨報</title>
+<title>初光 First Light｜市場重點晨報</title>
+<meta name="apple-mobile-web-app-title" content="初光">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3CclipPath id='c'%3E%3Crect width='64' height='64' rx='14'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23c)'%3E%3Cpath d='M0 0h64v64H0z' fill='%236fded2'/%3E%3Ccircle cx='32' cy='33' r='19' fill='%23ff8a55'/%3E%3Cpath d='M0 40h64v24H0z' fill='%2306343a'/%3E%3Cpath d='M19 48h26M25 56h14' stroke='%23ffd9a0' stroke-width='4' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E"><link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@900&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
@@ -98,17 +99,17 @@ details li{margin-bottom:8px}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.snap{grid-template-columns:repeat(2,minmax(0,1fr))}.snap div:last-child{grid-column:span 2}.ev{grid-template-columns:minmax(0,1fr)}.ev>div{border-right:0;border-bottom:1.5px solid var(--line)}.ev>div:last-child{border-bottom:0}.split{grid-template-columns:minmax(0,1fr)}.nav{margin-left:0;width:100%}.nav select{flex:1}}
 @media(max-width:420px){.mx td.d{width:38px}.mx th{font-size:12px}}
 </style>
-<link rel="stylesheet" href="stage.css?v=1"><link rel="stylesheet" href="skin.css?v=1"><meta name="theme-color" content="#0c4a4e">
+<link rel="stylesheet" href="stage.css?v=2"><link rel="stylesheet" href="skin.css?v=1"><meta name="theme-color" content="#0c4a4e">
 </head>
 <body>
 <!-- 2026-12-30 改版：首屏「海上日出」。stage.css、stage.js 是共用鏡頭，scene.js 是造型，skin.css 是下半頁外觀 -->
 <section class="s-stage" aria-label="今天的市場溫度"><div class="s-view k-hero" id="sview"><canvas role="img" aria-label="海上日出。太陽離海面的高度是今天的市場溫度，海上每一盞燈是一個判斷，燈下的光點是證據。"></canvas></div>
-<div class="s-steps" id="steps"><div class="s-step" data-k="hero"><div class="s-top"><span class="s-mark">三庫合一晨報</span><nav id="nav"></nav></div>
+<div class="s-steps" id="steps"><div class="s-step" data-k="hero"><div class="s-top"><span class="s-mark">初光 <i>First Light</i><small>市場重點晨報</small></span><nav id="nav"></nav></div>
 <h2 class="s-h1" id="h1"><span>讀取中</span></h2><div class="s-ld"><p><span id="lead"></span><small id="date"></small></p><div class="s-big"><b class="s-n" id="big">—</b><span id="bigt">度，市場溫度</span></div></div></div></div></section>
 <header class="band top" id="full">
 <div class="wrap">
   <div class="mast">
-    <div class="logo">三庫合一晨報</div>
+    <div class="logo">初光｜市場重點晨報</div>
     <div class="nav">
       <button id="prev" type="button">← 前一天</button>
       <select id="pick" aria-label="選擇日期"></select>
@@ -143,14 +144,14 @@ details li{margin-bottom:8px}
 
 <footer class="band foot">
 <div class="wrap">
-  <p>每天 08:30 由三個站的最新一期合成：<a href="https://gundamnboy.github.io/advisory-rewrite/">投顧知識庫</a>、<a href="https://gundamnboy.github.io/podcast-knowledge-digest/">Podcast 摘譯</a>、<a href="https://gundamnboy.github.io/chart-of-the-day/">每日五圖</a>（五圖 11:45 才發布，所以 08:30 用的是前一期）。每一條證據都掛著出處，發布前由程式核對編號與數字。判斷與做法由 Claude 依三站內容整理，非投資建議。</p>
+  <p>每天 08:30 由三個站的最新一期合成：<a href="https://gundamnboy.github.io/advisory-rewrite/">星圖</a>、<a href="https://gundamnboy.github.io/podcast-knowledge-digest/">弦外</a>、<a href="https://gundamnboy.github.io/chart-of-the-day/">顯影</a>（顯影 11:45 才發布，所以 08:30 用的是前一期）。每一條證據都掛著出處，發布前由程式核對編號與數字。判斷與做法由 Claude 依三站內容整理，非投資建議。</p>
 </div>
 </footer>
 
 <script>
 {
 const ST = {up:["加強","up"], turn:["轉向","turn"], div:["背離","div"], new:["新增","new"], down:["減弱","down"]};
-const SRC = [["news","新聞儀表板","原文"],["podcast","Podcast","收聽"],["chart","每日五圖","原站"]];
+const SRC = [["news","星圖　新聞","原文"],["podcast","弦外　節目","收聽"],["chart","顯影　圖表","原站"]];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl = u => /^https:\/\//.test(String(u || "")) ? esc(u) : "";

@@ -1,4 +1,4 @@
-# 三庫合一晨報
+# 初光 First Light｜市場重點晨報（原名：三庫合一晨報）
 
 每天台北 08:30，把三個站的最新一期合成一頁：
 [投顧知識庫](https://gundamnboy.github.io/advisory-rewrite/)、
