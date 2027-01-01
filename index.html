@@ -209,6 +209,9 @@ function render(d){
   $("#main").innerHTML = h;
 }
 
+/* 換日期時整頁重開，首屏的太陽、判斷和下面的晨報才會是同一天 */
+function go(date){ try{ sessionStorage.setItem("full","1"); }catch(e){} history.replaceState(null,"","#"+date); location.reload(); }
+
 async function load(date){
   const e = DAYS.find(x => x.date === date) || DAYS[0];
   try{ DOC = await J(e.file); render(DOC); if(location.hash.slice(1) !== e.date && !/^#j\d/.test(location.hash)) history.replaceState(null, "", "#" + e.date); }
@@ -221,9 +224,9 @@ async function load(date){
     DAYS = (idx.days || []).slice().sort((a, b) => b.date.localeCompare(a.date));
     if(!DAYS.length) throw new Error("index.json 沒有任何一期");
     $("#pick").innerHTML = DAYS.map(d => `<option value="${esc(d.date)}">${esc(d.date)}（${esc(d.weekday || "")}）</option>`).join("");
-    $("#pick").onchange = () => load($("#pick").value);
-    $("#prev").onclick = () => { const i = DAYS.findIndex(x => x.date === DOC.date); if(DAYS[i+1]) load(DAYS[i+1].date); };
-    $("#next").onclick = () => { const i = DAYS.findIndex(x => x.date === DOC.date); if(DAYS[i-1]) load(DAYS[i-1].date); };
+    $("#pick").onchange = () => go($("#pick").value);
+    $("#prev").onclick = () => { const i = DAYS.findIndex(x => x.date === DOC.date); if(DAYS[i+1]) go(DAYS[i+1].date); };
+    $("#next").onclick = () => { const i = DAYS.findIndex(x => x.date === DOC.date); if(DAYS[i-1]) go(DAYS[i-1].date); };
     const want = location.hash.slice(1);
     await load(/^\d{4}-\d{2}-\d{2}$/.test(want) ? want : DAYS[0].date);
   }catch(err){
@@ -234,6 +237,6 @@ async function load(date){
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="stage.js?v=2"></script>
-<script src="scene.js?v=2"></script>
+<script src="scene.js?v=3"></script>
 </body>
 </html>
