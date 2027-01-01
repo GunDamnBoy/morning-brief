@@ -1,9 +1,43 @@
 {
  "title": "三庫合一晨報",
- "updated": "2026-12-31T09:09:15+08:00",
- "updatedLabel": "12/31 09:09",
- "count": 31,
+ "updated": "2027-01-01T09:09:28+08:00",
+ "updatedLabel": "01/01 09:09",
+ "count": 32,
  "days": [
+  {
+   "date": "2027-01-01",
+   "weekday": "五",
+   "file": "data/2027-01-01.json",
+   "headline": "10 年期收上 5.10%：債券停買、科技股先減一成，油價急漲不追",
+   "thermo": 23,
+   "judgments": [
+    {
+     "short": "債券停買減長債",
+     "status": "up"
+    },
+    {
+     "short": "科技股先減一成",
+     "status": "up"
+    },
+    {
+     "short": "油銅急漲不追",
+     "status": "new"
+    },
+    {
+     "short": "台股量增收黑",
+     "status": "up"
+    },
+    {
+     "short": "記憶體反彈就減",
+     "status": "div"
+    }
+   ],
+   "status": {
+    "up": 3,
+    "new": 1,
+    "div": 1
+   }
+  },
   {
    "date": "2026-12-31",
    "weekday": "四",
