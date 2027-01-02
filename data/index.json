@@ -1,9 +1,42 @@
 {
  "title": "三庫合一晨報",
- "updated": "2027-01-01T09:09:28+08:00",
- "updatedLabel": "01/01 09:09",
- "count": 32,
+ "updated": "2027-01-02T09:09:19+08:00",
+ "updatedLabel": "01/02 09:09",
+ "count": 33,
  "days": [
+  {
+   "date": "2027-01-02",
+   "weekday": "六",
+   "file": "data/2027-01-02.json",
+   "headline": "美以空襲伊朗：能源先停止減碼，長債、科技、記憶體照減，台股融資先降",
+   "thermo": 19,
+   "judgments": [
+    {
+     "short": "能源停止減碼",
+     "status": "turn"
+    },
+    {
+     "short": "長債反彈也要賣",
+     "status": "up"
+    },
+    {
+     "short": "科技減一成照做",
+     "status": "up"
+    },
+    {
+     "short": "台股先降融資",
+     "status": "up"
+    },
+    {
+     "short": "記憶體再減三分之一",
+     "status": "up"
+    }
+   ],
+   "status": {
+    "turn": 1,
+    "up": 4
+   }
+  },
   {
    "date": "2027-01-01",
    "weekday": "五",
